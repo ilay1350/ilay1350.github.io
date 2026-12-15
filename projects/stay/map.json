@@ -207,7 +207,7 @@
    "img": "match-cut-pair.jpg"
   }
  ],
- "edit": "Cut in DaVinci Resolve over ten numbered timelines, STAY 01 to STAY 10. The final one is 1758 frames at 24 fps: 12 video clips from 7 generated takes and 14 audio clips. All sound is the sync audio generated with the takes, prompted as diegetic only with no music; the one spoken line, \"Watch out!\", is subtitled. The 720p cut was upscaled to 1080p with Topaz Video on Higgsfield at 11:57 UTC, three minutes before the hackathon deadline.",
+ "edit": "Cut in DaVinci Resolve over ten numbered timelines, STAY 01 to STAY 10. The final one is 1758 frames at 24 fps: 12 video clips from 7 generated takes and 14 audio clips. All sound is the sync audio generated with the takes, prompted as diegetic only with no music; the one spoken line, \"Watch out!\", is subtitled. The 720p cut was upscaled to 1080p with Topaz Video on Higgsfield.",
  "sources": [
   "D:/SMM/Свои проекты/Hakaton Run-time/STAY/board/shots.txt (38 panels) and board/timeline.json (38 entries)",
   "D:/SMM/Свои проекты/Hakaton Run-time/STAY/*.blend: STAY-Camera, STAY-Camera-02, -03, -04, -07, -08, -09, STAY-Needle-AB, STAY-Needle-C",
