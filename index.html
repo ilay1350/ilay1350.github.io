@@ -87,6 +87,13 @@ ol.steps{list-style:none;margin:40px 0 0;padding:0}
 .tagbar i{display:block;height:100%}
 .legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mute)}
 .legend i{display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:-1px}
+.bignum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(36px,4vw,56px);padding-top:24px;border-top:2px solid var(--ink)}
+.bignum b{display:block;font:800 clamp(44px,5.4vw,84px)/.95 "Big Shoulders Display",sans-serif;color:var(--acc)}
+.bignum span{display:block;margin-top:8px;font-size:15px;color:var(--mute)}
+.shots{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:36px}
+.shots figure{margin:0}.shots img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center;border-radius:2px;cursor:zoom-in;display:block}
+.shots figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+@media(max-width:800px){.bignum{grid-template-columns:1fr 1fr}.shots{grid-template-columns:1fr}}
 .result{margin-top:30px;padding-top:22px;border-top:2px solid var(--ink);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
 .result p:first-child{font-size:clamp(20px,2vw,26px);line-height:1.35}
 @media(max-width:800px){.intro,.result{grid-template-columns:minmax(0,1fr)}.steps li{grid-template-columns:minmax(0,1fr)}}
@@ -190,20 +197,33 @@ footer h2{font-size:clamp(64px,10vw,150px)}
 </section>
 
 <section class="pad w" id="vertical">
- <div class="sh"><h2 class="big">Reels and tests</h2><p>Vertical work: a Reel, a one-take dream with its Blender blockout, a character test.</p></div>
+ <div class="sh"><h2 class="big">Reels and tests</h2><p>Vertical work: a one-take dream with its Blender blockout, and a character test.</p></div>
  <div class="vgrid" id="vlist"></div>
 </section>
 
 <section class="case" id="editing">
  <div class="pad w">
-  <div class="sh"><h2 class="big">An editing system for a surgeon’s blog</h2></div>
+  <div class="sh"><h2 class="big">An editing system for a surgeon’s blog</h2><p>Research · a library of every video she has filmed · word-level transcripts · visual identity · editing pipeline</p></div>
   <div class="intro">
-   <p class="lede">My wife is a plastic surgeon in Moscow. Her Reels now get cut from a single prompt, because the slow part was done first: research, the whole archive transcribed and tagged, and the rules written down.</p>
-   <p>Most Reels editing starts from scratch every time: watch the footage, find the good take, cut the pauses. I wanted the opposite: every thought she has ever said on camera is already a searchable line with a timecode, every topic is ranked, and the cut follows rules that we argued out once. Then “make #148” is enough to get a timeline in DaVinci Resolve with speech trimmed, layers placed and markers set. I direct and review; AI agents do the assembly.</p>
+   <p class="lede">My wife is a plastic surgeon in Moscow. I turned years of her raw footage into a searchable library and built the whole production around it, from the research to the look of the account.</p>
+   <p>Most Reels editing starts from scratch every time: watch hours of footage, find the good take, cut the pauses by ear. I wanted the opposite. First I studied what actually works for surgeons. Then every video she has ever filmed was collected, every word she has said on camera was transcribed with its timecode, every topic was ranked, and the account got its own visual system. Now “make #148” is enough to get a timeline in DaVinci Resolve with speech trimmed, layers placed and markers set. I direct and review; AI agents do the assembly.</p>
+  </div>
+  <div class="bignum">
+   <div><b>7,815</b><span>Reels of 54 surgeons analysed</span></div>
+   <div><b>4,699</b><span>of her videos in one library</span></div>
+   <div><b>1,021</b><span>clips transcribed word by word</span></div>
+   <div><b>Weeks → hours</b><span>for a deeply edited Reel</span></div>
+  </div>
+  <div class="shots">
+   <figure><img src="projects/editing-system/research-02.jpg" alt="Research deck: 54 surgeons and all their Reels" loading="lazy" data-cap="The research: 54 surgeons, 7,815 Reels, each surgeon’s hits compared with their own ordinary Reels."><figcaption>The research</figcaption></figure>
+   <figure><img src="projects/editing-system/transcript.jpg" alt="A word-timed transcript of a raw clip" loading="lazy" data-cap="Every word has a start and an end time, so pauses and restarts are cut exactly between words."><figcaption>The library, as text</figcaption></figure>
+   <figure><img src="projects/editing-system/profile-look.jpg" alt="The new account's visual identity" loading="lazy" data-cap="The visual identity: palette, typefaces, avatar, highlights and first frames."><figcaption>The visual identity</figcaption></figure>
   </div>
   <ol class="steps" id="steps"></ol>
+  <button class="mapbtn" type="button" data-map="editing-system" aria-expanded="false" aria-controls="map-editing-system">Open the project map<span aria-hidden="true">+</span></button>
+  <div class="pmap" id="map-editing-system" hidden></div>
   <div class="result">
-   <p>The slow part was done once. Now a new Reel starts from one line: the clip number and what it should feel like.</p>
+   <p>The slow part was done once. A deeply edited Reel that used to take weeks now takes hours: it starts from one line, the clip number and what it should feel like.</p>
    <p class="meta">Below are five of her Reels from this system. They are in Russian; the descriptions say what each one is about. Patient photos are shown with their consent.</p>
   </div>
   <div class="vgrid" id="reels"></div>
@@ -278,7 +298,14 @@ const films=[
   why:'My own experiment: can I put myself into a game world and keep my face and my voice?',
   did:'Character sheet from my real photos, voice timbre from my own recording, lines in English. The game HUD (money counter, wanted stars, minimap) built in After Effects with a script.',
   how:'The digits of the interface font were redrawn from scratch, twelve glyphs in all. The HUD was laid over 14 shots, and the BUSTED card closes the joke.',
-  tools:'Seedance 2.5 Reference and Flash · MAGI · Seed Audio 1.5 · After Effects · Topaz 4K · DaVinci Resolve'}
+  tools:'Seedance 2.5 Reference and Flash · MAGI · Seed Audio 1.5 · After Effects · Topaz 4K · DaVinci Resolve'},
+ {f:'uninvited-guests',q:true,t:'Uninvited Guests',spec:'30 s · 4:3 · Reel · Nov 2026',
+  log:'Game night on the couch with the game’s own characters. Then three more from the older game knock on the door with pizza: “Heard you started without us.”',
+  why:'My own reel: can one prompt carry a whole 30-second scene with a twist, with me in the lead among the game’s characters?',
+  did:'The references (my sheet, a 1980s Miami room, new outfits), four 30-second Seedance 2.5 takes of the full story, and a cut built from the best shots of two of them.',
+  how:'Take 1 had the best acting, but a shirt sleeve vanished for 52 frames. Instead of generating again, I drew it back by script from a mirrored patch of the same shirt, tracked to the arm. Every shot existed in two takes, so I picked them one by one, 8 from one take and 4 from the other, and matched their colour.',
+  tools:'Seedance 2.5 · Nano Banana · GPT Image · Seedream 4.5 · Python and OpenCV · DaVinci Resolve',
+  num:[['2,439','views on Instagram and Facebook'],['95%','of Instagram viewers were not followers'],['28%','of all likes landed on the guests’ entrance']]}
 ];
 const story=x=>`<div class="pad w"><div class="cap">
  <div><p class="meta">${esc(x.spec)}</p><h2 class="big">${esc(x.t)}</h2>${x.num?`<div class="num">${x.num.map(n=>`<div><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join('')}</div>`:''}</div>
@@ -296,7 +323,6 @@ document.getElementById('films').innerHTML=`<div class="film" style="margin-top:
  films.slice(1).map(x=>`<article class="film"><div class="wide${x.q?' q':''}">${frame(x)}</div>${story(x)}</article>`).join('');
 
 const vert=[
- ['gta-guests','Uninvited Guests','30 s · Reel · Nov 2026','I invited friends over to play a game. The game’s characters showed up instead. 2,439 views in two days, 95% of them not followers.'],
  ['that-dream-again','That Dream Again','36 s · 4K · Nov 2026','A first-person dream in one take, down a ruined stairwell. A grey Blender blockout set the camera path, and Seedance followed it.','dream-blender-vs-seedance','The Blender blockout next to the film'],
  ['vika','Vika','10 s · character test','A painted 3D girl for a future cartoon: blue and red pencil strokes over the render, stepped animation under a smooth camera.']
 ];
@@ -308,10 +334,11 @@ const tags=[['Ready',71,'#e8c36a'],['Needs trim',39,'#a88d4f'],['Duplicate',117,
 const tot=tags.reduce((a,t)=>a+t[1],0);
 const steps=[
  ['7,815','Reels of 54 surgeons','Research','We collected and transcribed the Reels of 54 plastic surgeons and compared what took off with what didn’t. The pattern that wins: a patient’s question, a straight answer, a real case, one strong line. No greeting, no summary. Posting often matters more than anything else.'],
- ['226 GB','12,542 files','Archive','Her whole cloud archive downloaded and catalogued: years of photos, raw clips and old posts, each file listed with its date and place.'],
- ['313','talking videos · 6.5 h · 37 shoot days','Transcription','Every clip where she speaks to camera went through Whisper locally, with a timestamp on every word. Pauses, stumbles and restarts became data, so cuts land exactly between words.'],
- ['110','distinct finished thoughts','Tagging','Each clip tagged locally: what it is about, the best opening line, and whether it is usable.',true],
- ['199','topics along the patient journey','Topics and rules','Topics ranked from “first doubts” to “after surgery”, 36 of them marked to shoot first. A profile of her: who she is, her people and places, her goals, and a list of what must never appear. A written editing rulebook, plus my own rules on top.'],
+ ['4,699','videos · 12,542 files · 226 GB','The library','Her whole cloud drive downloaded and catalogued: years of raw clips, photos and old posts, each file listed with its date and place. Nothing is lost in a folder any more.'],
+ ['1,021','clips · 9.4 h of speech · 43,418 words','Transcription','Every clip with sound went through Whisper on my own GPU, with a start and an end time on every word. Pauses, stumbles and restarts became data, so cuts land exactly between words, and any phrase she has ever said can be found by searching text.'],
+ ['313','talking-to-camera videos · 110 finished thoughts','Tagging','Each talking clip numbered and tagged: what it is about, the best opening line, and whether it is usable.',true],
+ ['199','topics along the patient journey','Topics and rules','Topics ranked from “first doubts” to “after surgery”, 36 of them marked to shoot first, 104 already answered somewhere in her footage. A profile of her: who she is, her people and places, her goals, and a list of what must never appear. A written editing rulebook, plus my own rules on top.'],
+ ['22','covers and stories','Visual identity','A look for the new account: near-black, warm white and one powder accent; four typefaces, each with one job; avatar, eight highlight covers, booking and FAQ stories; a one-page guide for filming and editing; a title generator and a tool that cuts her figure out so the title sits behind her.'],
  ['19','scripts','Tools','Pause cutting by word timing, voice cleanup in three strengths, background masks, music fitted under the voice, a sound library, and assembly of the timeline in DaVinci Resolve through its API, with frame checks.']
 ];
 document.getElementById('steps').innerHTML=steps.map(s=>`<li><div><b>${esc(s[0])}</b><small>${esc(s[1])}</small></div><div><h4>${esc(s[2])}</h4><p>${esc(s[3])}</p>${s[4]?`<div class="tagbar" role="img" aria-label="313 clips by tag">${tags.map(t=>`<i style="width:${(t[1]/tot*100).toFixed(2)}%;background:${t[2]}"></i>`).join('')}</div><div class="legend">${tags.map(t=>`<span><i style="background:${t[2]}"></i>${esc(t[0])} ${t[1]}</span>`).join('')}</div>`:''}</div></li>`).join('');
@@ -348,7 +375,7 @@ const drawMap=(m,dir)=>{
  return stats+path+groups+ed;
 };
 document.addEventListener('click',async e=>{
- const img=e.target.closest('.pmap img');
+ const img=e.target.closest('.pmap img,.shots img');
  if(img){lb.querySelector('img').src=img.src;lb.querySelector('img').alt=img.alt;lb.querySelector('p').textContent=img.dataset.cap||'';lb.hidden=false;return}
  const b=e.target.closest('.mapbtn');if(!b)return;
  const box=document.getElementById('map-'+b.dataset.map);

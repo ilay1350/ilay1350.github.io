@@ -1,0 +1,141 @@
+{
+ "slug": "editing-system",
+ "stats": [
+  [
+   "7,815",
+   "Reels of 54 plastic surgeons analysed"
+  ],
+  [
+   "4,699",
+   "videos in her archive, 226 GB in all"
+  ],
+  [
+   "1,021",
+   "clips transcribed word by word"
+  ],
+  [
+   "9.4 h",
+   "of speech, 43,418 words, all searchable"
+  ],
+  [
+   "199",
+   "topics ranked along the patient journey"
+  ],
+  [
+   "22",
+   "highlight covers and stories designed"
+  ]
+ ],
+ "groups": [
+  {
+   "title": "The research",
+   "note": "Before touching her footage I wanted to know what actually works for surgeons. Each surgeon’s hits were compared with that same surgeon’s ordinary Reels, so the account size cancels out. The result is a 61-slide deck written for her, in Russian.",
+   "items": [
+    {
+     "img": "research-01.jpg",
+     "label": "The deck",
+     "note": "Shoot three or four times more often, and talk instead of lecturing. One idea per screen, each backed by real Reels."
+    },
+    {
+     "img": "research-02.jpg",
+     "label": "54 surgeons, every Reel",
+     "note": "7,815 Reels with views, 1,190 hits, 318 of them above 500,000 views."
+    },
+    {
+     "img": "research-03.jpg",
+     "label": "A patient’s question beats a monologue",
+     "note": "259k views for a consultation that opens with the patient’s words, 13.6k for a monologue by the same surgeon."
+    },
+    {
+     "img": "research-04.jpg",
+     "label": "Frequency matters most",
+     "note": "Accounts posting 16–30 Reels a month get about 52 hits a year; under 8 a month, about 7."
+    },
+    {
+     "img": "research-05.jpg",
+     "label": "199 topics",
+     "note": "36 to shoot first, and 104 that she has already answered somewhere in her old footage."
+    },
+    {
+     "img": "research-06.jpg",
+     "label": "The formula",
+     "note": "The other person’s question, a one-line answer, two or three steps through a real case, a strong last line. No greeting, no summary."
+    }
+   ]
+  },
+  {
+   "title": "The library",
+   "note": "Her whole cloud drive, 12,542 files, was downloaded and catalogued. Every clip with sound went through Whisper on my own GPU, so each word has a start and an end time. The talking-to-camera clips were then numbered, tagged and ranked, and a Reel starts from a number.",
+   "items": [
+    {
+     "img": "transcript.jpg",
+     "label": "A transcript is a timeline",
+     "note": "A 16-minute raw clip, 1,379 timed words. The 13.5 s pause and the restart are cut exactly between words, without scrubbing through the footage."
+    },
+    {
+     "img": "library-candidates.jpg",
+     "label": "Clips by number",
+     "note": "The best candidates from 313 talking-to-camera videos. “Make #148” is a complete brief."
+    }
+   ]
+  },
+  {
+   "title": "The visual identity",
+   "note": "A new account needed one look across Reels, covers, avatar and highlights. Colours: near-black, warm white and one powder accent. Type: Unbounded for headlines, Yeseva One for numbers only, KOT-Eitai Gothic for subtitles, Inter for small text.",
+   "items": [
+    {
+     "img": "profile-look.jpg",
+     "label": "The final look",
+     "note": "The profile as it will appear: avatar, highlights and the grid of first frames, with subtitle fonts compared side by side."
+    },
+    {
+     "img": "memo-1.jpg",
+     "label": "One-page guide",
+     "note": "Colours, fonts, how to film, and what must never appear: surgery footage, nudity, before-and-after photos, patients without written consent."
+    },
+    {
+     "img": "memo-2.jpg",
+     "label": "Edit order in DaVinci Resolve",
+     "note": "The same guide for the person editing: nine steps, track by track."
+    },
+    {
+     "img": "avatar-options.jpg",
+     "label": "Avatar",
+     "note": "Three options from a photo shoot, checked at the size Instagram actually shows."
+    },
+    {
+     "img": "highlight-covers.jpg",
+     "label": "Eight highlight covers",
+     "note": "Black-and-white photos, one powder detail each, checked at full size and at the size on the profile."
+    },
+    {
+     "img": "stories-booking.jpg",
+     "label": "Booking stories",
+     "note": "Six stories: what a consultation is, the format, what happens there, where she works, and how to book."
+    },
+    {
+     "img": "stories-faq.jpg",
+     "label": "FAQ stories",
+     "note": "Eight stories built from her own answers to patients’ frequent questions, only shortened."
+    }
+   ]
+  },
+  {
+   "title": "The production kit",
+   "note": "Small tools so that the look survives every new Reel, whoever edits it.",
+   "items": [
+    {
+     "img": "title-tool.jpg",
+     "label": "Title generator",
+     "note": "Type two lines and save. Out comes a transparent 1080×1920 title, numbers set in the right font automatically."
+    },
+    {
+     "img": "title-behind-head.jpg",
+     "label": "The title sits behind her",
+     "note": "A cut-out of her figure goes over the title for the first three seconds. Drag a clip onto one file and the cut-out appears next to it."
+    }
+   ]
+  }
+ ],
+ "edit": "Before, one Reel meant days of watching raw footage to find a good take, then cutting by ear. Now the footage is text. I pick a topic, the matching clip already has its number, and an agent trims the pauses by word timing, cleans the voice, fits the music under it and builds the timeline in DaVinci Resolve with the title, the cut-out and markers in place. I review and adjust. What used to take weeks now takes hours."
+}

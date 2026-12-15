@@ -1,0 +1,186 @@
+{
+ "slug": "uninvited-guests",
+ "stats": [
+  [
+   "4",
+   "Seedance 2.5 takes of the whole story, 30 s each, with sound"
+  ],
+  [
+   "12",
+   "shots in the cut: 8 from take 1, 4 from take 4"
+  ],
+  [
+   "52",
+   "frames with a redrawn shirt sleeve"
+  ],
+  [
+   "2,439",
+   "views on Instagram and Facebook"
+  ]
+ ],
+ "groups": [
+  {
+   "title": "Cast and room",
+   "note": "I started from a guide's asset pack: one room and a set of character sheets. I put my own sheet in as the lead, turned the room into a 1980s Miami beach house and changed two outfits. Nine images went into every take as references.",
+   "items": [
+    {
+     "img": "my-sheet.jpg",
+     "label": "Me, character sheet",
+     "note": "The identity reference: front and back, a close-up and two profiles. Black tee, grey joggers, yellow watch strap."
+    },
+    {
+     "img": "room-base-and-miami.jpg",
+     "label": "The room, base and Miami redesign",
+     "note": "Top: the room from the pack. Bottom: a Nano Banana edit with coral and turquoise walls, rattan furniture, terrazzo and a flamingo neon. Layout and camera angles were locked in the prompt."
+    },
+    {
+     "img": "outfit-pink-bomber.jpg",
+     "label": "New outfit for one of the game's characters",
+     "note": "Only the clothes changed: pink satin bomber, white crop top, denim shorts. Face, poses and sheet layout stayed."
+    },
+    {
+     "img": "outfit-track-jacket-rejected.jpg",
+     "label": "Red track jacket, rejected",
+     "note": "First outfit for the host, made in GPT Image 2.6 after Nano Banana flagged the jacket edit as NSFW twice. I went with a palm-tree shirt instead."
+    },
+    {
+     "img": "palm-shirt-sleeve-sheet.jpg",
+     "label": "Palm-tree shirt, side view before and after",
+     "note": "The shirt sheet (GPT Image 2.6, then a Seedream 4.5 pass to clean the skin) lost a sleeve in the side view. A second GPT Image 2.6 edit put it back for the later takes."
+    }
+   ]
+  },
+  {
+   "title": "Four takes",
+   "note": "The whole story was one prompt: 12 shots with hard cuts, eight short English lines, a hand-held camera and off-centre frames. Every take is a full 30-second run of it.",
+   "items": [
+    {
+     "img": "take1-wide.jpg",
+     "label": "Take 1, 16:9 at 480p",
+     "note": "Became the base: the best light, the knock with the console beep, the big \"No way!\" and the pizza close-up. Its faults: a controller thrown into the lens, a missing sleeve, guests lost in the last shot."
+    },
+    {
+     "img": "take2-vertical-rejected.jpg",
+     "label": "Take 2, vertical, rejected",
+     "note": "Same story in 9:16 with my own laugh and \"No way!\" as a voice reference. The light came out burned and reddish, my head was cut off in the jump and the laugh did not carry over."
+    },
+    {
+     "img": "take3-rejected.jpg",
+     "label": "Take 3, rejected",
+     "note": "Take 1's seed with three fixes: no thrown controller, the fixed shirt, my voice. The knock was filmed from behind our backs and the ending was dim, so take 1 stayed."
+    },
+    {
+     "img": "take4-4x3.jpg",
+     "label": "Take 4, 4:3 at 720p",
+     "note": "I ran this one myself on the site. The controller and the sleeve were right from the start, and four of its shots went into the cut."
+    }
+   ]
+  },
+  {
+   "title": "Fixes",
+   "note": "Take 1 had the performances I wanted, so I repaired it shot by shot instead of generating again.",
+   "items": [
+    {
+     "img": "sleeve-before-after.jpg",
+     "label": "Missing sleeve, before and after",
+     "note": "Frame 372 of take 1. Left: the 1080p upscale with a bare shoulder. Right: the sleeve drawn on a transparent layer over it."
+    },
+    {
+     "img": "sleeve-in-motion.jpg",
+     "label": "The sleeve across the walk to the door",
+     "note": "The fabric is a mirrored patch of the same shirt's back. The sleeve is a cylinder that follows tracked points on the arm, takes its light from the skin, and gets the same blur and noise as the back."
+    },
+    {
+     "img": "mix-board.jpg",
+     "label": "Picking each shot from two takes",
+     "note": "Left in each pair: take 1 cropped to 4:3. Right: take 4. Framed in yellow is what went into the cut. Take 4's colour was pulled toward take 1 and given light grain so they match."
+    }
+   ]
+  },
+  {
+   "title": "Format and cover",
+   "note": "Choices made after seeing the cut in the feed.",
+   "items": [
+    {
+     "img": "layout-blurred-rejected.jpg",
+     "label": "Vertical on a blurred fill, rejected",
+     "note": "Version 12 put the 4:3 frame on a blurred copy of itself. I asked for black, and the final file drops the bars: 1080 by 810."
+    },
+    {
+     "img": "frame-4x3-vs-16x9.jpg",
+     "label": "4:3 cut and a 16:9 draft",
+     "note": "Left: the 4:3 crop in the final. Right: version 16, a full-width draft with the twist moved to the start, made after the first stats came in."
+    },
+    {
+     "img": "cover.jpg",
+     "label": "Cover",
+     "note": "The \"No way!\" frame from take 4, upscaled 2x with DaVinci Super Scale and graded like the reel. Picked from two crops."
+    }
+   ]
+  },
+  {
+   "title": "Key frames",
+   "note": "Four of us and a game, then a knock.",
+   "items": [
+    {
+     "img": "kf-start.jpg",
+     "label": "The game goes in",
+     "note": "The reel opens mid-action, with the disc going into the console."
+    },
+    {
+     "img": "kf-knock.jpg",
+     "label": "Three knocks",
+     "note": "\"You expecting somebody?\" Everyone turns to the door."
+    },
+    {
+     "img": "kf-doorway.jpg",
+     "label": "Heard you started without us.",
+     "note": "The game's older crew in the doorway with pizza and soda. Likes peaked at 0:19, around their entrance: 28% of all likes."
+    },
+    {
+     "img": "kf-hug.jpg",
+     "label": "The hug",
+     "note": "The old man nearly lifts me off the floor."
+    },
+    {
+     "img": "kf-cheer.jpg",
+     "label": "Last shot",
+     "note": "Arms up at the screen, shot from behind the sofa. This one is from take 1."
+    }
+   ]
+  }
+ ],
+ "process": [
+  {
+   "title": "Idea",
+   "text": "I sit down to play a game with three of its characters. Three more, the older crew from the earlier game, knock on the door with pizza: \"Heard you started without us.\" The room and most character sheets came from a guide's asset pack; I put myself in as the lead and rewrote the room and two outfits.",
+   "img": "kf-doorway.jpg"
+  },
+  {
+   "title": "References",
+   "text": "The room became a 1980s Miami beach house in Nano Banana. Outfits were changed in GPT Image 2.6, with a Seedream 4.5 pass to clean the skin texture. When the side view of the shirt lost a sleeve, I fixed the sheet before the next take.",
+   "img": "room-base-and-miami.jpg"
+  },
+  {
+   "title": "Takes",
+   "text": "One Seedance 2.5 prompt in reference mode: nine images, 12 shots, eight lines, a hand-held camera and no centred frames. Three takes at 480p (16:9, 9:16, and 16:9 again with fixes) and a fourth in 4:3 at 720p. Take 1 had the best light and acting but carried a thrown controller, a missing sleeve and a weak last shot.",
+   "img": "take1-wide.jpg"
+  },
+  {
+   "title": "Repairing take 1",
+   "text": "The ByteDance upscale to 1080p softened faces and narrowed the eyes, so faces and hands were rebuilt from the 480p original with an RVM matte, keeping the upscale's colour. The thrown controller was cut out. The sleeve was drawn back by script on 52 frames.",
+   "img": "sleeve-before-after.jpg"
+  },
+  {
+   "title": "Two takes, one cut",
+   "text": "Every shot existed twice, in take 1 and take 4. I picked them one by one: 8 from take 1, 4 from take 4. Take 1 was cropped to 4:3 with a frame that drifts with the action, and take 4's colour was matched to it.",
+   "img": "mix-board.jpg"
+  },
+  {
+   "title": "Format and sound",
+   "text": "24 fps looked choppy after upload, but a 60 fps version with Optical Flow felt too smooth. The blurred background went, then the bars. I tested louder footsteps and a quieter thud at the door and kept the sound as it was, mastered to -14 LUFS.",
+   "img": "layout-blurred-rejected.jpg"
+  }
+ ],
+ "edit": "Cut in DaVinci Resolve from timelines built by script: 12 shots in 30.0 seconds at 24 fps, 4:3, 1080 by 810. Eight shots come from take 1 (upscaled, faces rebuilt from the original, sleeve redrawn) and four from take 4, colour-matched to each other. All sound is from the takes: the two tracks are mixed across the cut, with take 1's door click and take 4's track for most of the second half, mastered to -14 LUFS. It reached 2,439 views on Instagram and Facebook. On Instagram 73% were still watching at 3 seconds, about 40% at 10 and 28% at the end, so the slow opening, not the twist, is where people left."
+}
