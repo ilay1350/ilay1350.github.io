@@ -182,33 +182,5 @@
    "img": "face-cleanup-source-vs-1080p.jpg"
   }
  ],
- "edit": "Cut in DaVinci Resolve at 24 fps: take 1 as the spine, single beats swapped for reshoots at the wheel and the headlight, 14 shots in 29 s and a 4 s BUSTED card on a blue freeze frame. Sound is a Seed Audio 1.5 track (dialogue in my timbre, street ambience) with native Seedance lines put back for No way and Again, plus a watch beep when the stars light up. The HUD was composited from After Effects renders with alpha, then the picture went through Topaz 4K and a grade with 11 LUTs, one per scene.",
- "sources": [
-  "Higgsfield c3a13d8e-f954-4014-ac84-cdaf13d622d3 (take 1, Seedance 2.5, 24 s, 720p, character sheet as @Image1)",
-  "Higgsfield d3b09888-b11c-4e50-a5a3-2ce8b4f61999 (take 2, 24 s, with voice sample a5cd985c)",
-  "Higgsfield bf05fe91-46b5-40c4-9b99-2e85fd440d8c (take 3, 24 s, prompt v4)",
-  "Higgsfield 5b64a245, 19db1aee, 0f5f998a, c463baf5, 53a994eb (beat reshoots, Seedance 2.5, 4 to 6 s)",
-  "Higgsfield 516fbdf1, 034771c2 (Seedance 2.5 video edit, Again at the headlight, 720p and 480p)",
-  "Higgsfield a45263d6, a1178580, 60ebfb16, 118fc863 (headlight tries, 5 s) and e1433b7a (Seedance 2.5 Flash, 6 s)",
-  "Higgsfield 8ca414b9-1089-422b-af90-cbf7690831fd (Seedance 2.5, 30 s, 1080p, whole cut as @Video1)",
-  "Higgsfield 3840a60f-0575-444a-a9c1-368ebf3e8c7d (Seed Audio 1.5, 25.2 s)",
-  "Higgsfield e7c8bfed-117d-4595-8850-d00631dbb0f4 (Topaz video, prob-4, 1280x720 to 3840x2160)",
-  "Generation count and 160 s: sum of durations of the 16 video jobs above (24+24+24+4+6+4+4+6+5+5+5+5+6+4+4+30)",
-  "17 h: first job c3a13d8e at 05:54 local, file 'Финал/Арест за глитч — к публикации 1080p.mp4' written 23:02 the same day (Dec 4)",
-  "14 shots: ffmpeg scdet (threshold 12) on 'Финал/Арест за глитч — к публикации 1080p.mp4', 14 cuts, the last one at 29.17 s into the BUSTED freeze; film length 33.42 s",
-  "D:/SMM/Свои проекты/Арест за глитч/Промпт Seedance.txt (13 beats, 7 lines, calm top-right corner)",
-  "D:/SMM/Свои проекты/Арест за глитч/Промпт v4 — по образцу, под Илью.txt (voice sample note)",
-  "D:/SMM/Свои проекты/Арест за глитч/After Effects — счётчик и BUSTED/Без повторов/Собрать счётчик и BUSTED.jsx (Slider with Hold keys, expression, stars, minimap, icon, BUSTED)",
-  "D:/SMM/Свои проекты/Арест за глитч/After Effects — счётчик и BUSTED/Без повторов/Источники.txt (minimap from GTA VI footage, icon, font reconstruction)",
-  "D:/SMM/Свои проекты/Арест за глитч/After Effects — счётчик и BUSTED/Без повторов/Медиа/Цифры интерфейса.png (12-glyph atlas, 32x672) and Vice HUD Numerals Study.ttf",
-  "D:/SMM/Свои проекты/Арест за глитч/After Effects — счётчик и BUSTED/Без повторов/Синхрон/Родной No way/ (native No way line)",
-  "D:/SMM/Свои проекты/Арест за глитч/Финал/Арест за глитч — оригинальный Again 1080p.mp4 (native Again line)",
-  "D:/SMM/Свои проекты/Арест за глитч/Монтаж Resolve/Сборка с часами/Часы — сигнал уведомления.wav, Часы — звёзды под стеклом.mov",
-  "D:/SMM/Свои проекты/Арест за глитч/Монтаж Resolve/Постпродакшен по референсу/Цвет/ (11 .cube LUTs), Маска интерфейса и часов.mov",
-  "D:/SMM/Свои проекты/Арест за глитч/MAGI — дубль до BUSTED/03 Промпт MAGI.txt, Вставка у колеса/MAGI — арест и лицо — 4с без графики.mp4",
-  "D:/SMM/Свои проекты/Арест за глитч/Монтаж Resolve/Чистка артефактов/Арест — исходник и Seedance 1080p.jpg",
-  "D:/SMM/Свои проекты/Арест за глитч/After Effects — счётчик и BUSTED/Без повторов/Resolve/BUSTED — 28 кадров.mov, BUSTED.png",
-  "D:/SMM/Свои проекты/Карты персонажей/ИТОГ_листы/2_спорт_v2.png (same file as char_ilya_sport — лист.png), README.md there",
-  "C:/Users/TBG/.claude/projects/D--SMM-------/memory/skhodstvo-tolko-po-nastoyashchim-foto.md (face from real photos, approved Nov 26)"
- ]
+ "edit": "Cut in DaVinci Resolve at 24 fps: take 1 as the spine, single beats swapped for reshoots at the wheel and the headlight, 14 shots in 29 s and a 4 s BUSTED card on a blue freeze frame. Sound is a Seed Audio 1.5 track (dialogue in my timbre, street ambience) with native Seedance lines put back for No way and Again, plus a watch beep when the stars light up. The HUD was composited from After Effects renders with alpha, then the picture went through Topaz 4K and a grade with 11 LUTs, one per scene."
 }

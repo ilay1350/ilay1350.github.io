@@ -207,23 +207,5 @@
    "img": "match-cut-pair.jpg"
   }
  ],
- "edit": "Cut in DaVinci Resolve over ten numbered timelines, STAY 01 to STAY 10. The final one is 1758 frames at 24 fps: 12 video clips from 7 generated takes and 14 audio clips. All sound is the sync audio generated with the takes, prompted as diegetic only with no music; the one spoken line, \"Watch out!\", is subtitled. The 720p cut was upscaled to 1080p with Topaz Video on Higgsfield.",
- "sources": [
-  "D:/SMM/Свои проекты/Hakaton Run-time/STAY/board/shots.txt (38 panels) and board/timeline.json (38 entries)",
-  "D:/SMM/Свои проекты/Hakaton Run-time/STAY/*.blend: STAY-Camera, STAY-Camera-02, -03, -04, -07, -08, -09, STAY-Needle-AB, STAY-Needle-C",
-  "D:/SMM/Свои проекты/Hakaton Run-time/STAY/camera02/BRIEF.md (grey blockout, 89 s, 24 fps, 36 mm sensor, table to door about 8 m)",
-  "Higgsfield project Stay c11b7f44-eccd-4cf5-a674-9e00b5bf7d87: 50 jobs listed; completed: 30 seedream_5_5 images, 12 seedance_2_5, 3 happy_wan, 3 happy_wan_prime videos; failed: 1 seedream_5_5, 1 seed_audio_1_5; first job 2026-12-12 15:31 UTC, last 2026-12-13 11:56 UTC",
-  "Higgsfield topaz_video job 9fc66009-7209-4afe-abc8-10729e1fa548, created 2026-12-13 11:57:03 UTC",
-  "D:/SMM/Свои проекты/Hakaton Run-time/STAY/DaVinci/STAY-10-Full-Flight-verification.json (1758 frames, 24 fps, 12 video clips, 14 audio clips, 7 media files, 1 subtitle)",
-  "D:/SMM/Свои проекты/Hakaton Run-time/STAY/DaVinci/Delivery/STAY-FINAL-Topaz-1080p.mp4 (1920x1080, 24 fps, 73.259 s)",
-  "D:/SMM/Свои проекты/Hakaton Run-time/STAY/DaVinci/Delivery/STAY-Support.txt (watermarked cut ready 11:57:38 UTC, deadline 12:00 UTC)",
-  "D:/SMM/Свои проекты/Hakaton Run-time/STAY/DaVinci/STAY-Project-Description.md and Applications/Talent/Talent.txt (idea, last image, tools)",
-  "D:/SMM/Свои проекты/Hakaton Run-time/STAY/Seedream-01/Continuity.md (groom left, bride right, ages 40/38/8, thread #D1FE17, kiss frame goes on the photo)",
-  "D:/SMM/Свои проекты/Hakaton Run-time/STAY/Happy-Wan-Takes/*/references.json (models, durations 36/29/22 s, 720p, previs video as camera guidance only)",
-  "D:/SMM/Свои проекты/Hakaton Run-time/STAY/Seedance-25-T02/Crack and Flight (start frames taken from Happy Wan takes ABC-02 f264 and ABC-01 f480)",
-  "D:/SMM/Свои проекты/Hakaton Run-time/STAY/Seedance-25-T05/Print/Print.txt (torn print, three lime stitches)",
-  "D:/SMM/Свои проекты/Hakaton Run-time/STAY/Seedream-Home-Starts-22/REJECTED.txt (G27, H28, H29 rejected)",
-  "D:/SMM/Свои проекты/Hakaton Run-time/STAY/Happy-Wan-Prime-07/Ending (H31 used as 12-08_Thread-Door.png, same hash)",
-  "D:/SMM/Свои проекты/Hakaton Run-time/STAY/STAY - audio.txt (diegetic sound only, no music)"
- ]
+ "edit": "Cut in DaVinci Resolve over ten numbered timelines, STAY 01 to STAY 10. The final one is 1758 frames at 24 fps: 12 video clips from 7 generated takes and 14 audio clips. All sound is the sync audio generated with the takes, prompted as diegetic only with no music; the one spoken line, \"Watch out!\", is subtitled. The 720p cut was upscaled to 1080p with Topaz Video on Higgsfield."
 }

@@ -193,27 +193,5 @@
    "img": "kitchen-two-angles.jpg"
   }
  ],
- "edit": "Cut in DaVinci Resolve at 24 fps over 16 timeline versions; the final runs 1455 frames, 60.6 s. The shouted lines and the crying are the generations' own audio; water, footsteps, cloth, the nails on the counter and the plasters were added from the Epidemic Sound library inside Higgsfield and placed frame by frame. The master was upscaled with Topaz to 2880x2160 through Higgsfield for 29 credits, with one patch at 44:04 that removed stray nail marks and a color fix at the cut at 49:18.",
- "sources": [
-  "Final cut, 1455 frames, 24 fps, 60.6 s, H.264 2880x2160: D:/SMM/Свои проекты/Слова-гвозди/Аниматик/07 — Кухня и объятие/Монтажный лист — монтаж 16, действия на кухне и вода тише (06.12).md",
-  "22 cuts: cut lists in Монтажный лист — монтаж 11, переклички в долю (05.12).md and Монтажный лист — монтаж 12, кухня в долю (05.12).md (same folder), plus the two built-in cuts of take 4a95b676 at 2.17 s and 3.79 s; ffmpeg scene detection on Words Like Nails - X 1600x1200.mp4 confirms 19 of them (the cut hidden behind Bob's back at frame 174 and two jump cuts are not detectable)",
-  "52 takes: D:/SMM/Свои проекты/Слова-гвозди/Сборка в Weavy/Дубли/01 to 52 (Карточка.txt in each), list to 2 Dec in Генерации Seedance/Видео-черновики с Higgsfield/Список.md",
-  "16 edit versions: timeline names 'монтаж 3' to 'монтаж 16' in the montage sheets and Медиа монтажа folders of Аниматик/07 — Кухня и объятие",
-  "10 Helen sheet versions and Bob v4/v5: D:/SMM/Свои проекты/Слова-гвозди/Ассеты/Elements — 02.12/ЧТО_ЗДЕСЬ.md",
-  "Sadness sheet: Ассеты/Эмоции Хелен — 02.12/ЧТО_ЗДЕСЬ.md, Higgsfield 7ddcf3ee",
-  "First take 28 Nov 10:16 (98efcac6) and the 30-second take 8a2b3316: Генерации Seedance/Видео-черновики с Higgsfield/Список.md; failure analysis in memory note slova-gvozdi.md",
-  "Release 6 Dec 2026: memory note slova-gvozdi-probnyj-rils.md and Статистика — пробный рилс (02.12).md",
-  "Previz 57.6 s, 'step one', 24.1 s, 'you begin' 35.93 s, chorus 41.83 s: memory notes slova-gvozdi.md, slova-gvozdi-kuhnya-dva-ugla.md; Раскадровка под The Fray.md",
-  "Beat grid measured from drum hits, frame 581.7, step 11.834 frames, old grid about 3 frames early: memory note slova-gvozdi-setka-doley.md; Монтажный лист — монтаж 11 and 12",
-  "Light reference: Свет — эталон.md, frame 11, Higgsfield feaf8e71; kitchen measurements 96/30 vs 44-47/2: memory note slova-gvozdi-kuhnya-dva-ugla.md; Ключевые кадры/Кухня-вход/Кухня — пересборка, решения Ильи (02.12 вечер).md",
-  "Second angle by video reference: angle 1 30927a9e, angle 2 812a8342, memory note vtoroy-ugol-po-prinyatomu-dublyu.md",
-  "Re-shoot at 720p from accepted draft: Ключевые кадры/Кухня-вход/Пластыри и объятие — пересъёмка 720p (b9265d5f); Bob 5dd1da23 to 4b93d0bb in Список.md",
-  "Acting reference: Референсы/Крик — тайминг по Ди Каприо/ЧТО_ЗДЕСЬ.md; Genjutsu take 66198568; Ключевые кадры/Сцена в шкафу/Разбор игры — клип-образец, паттерн плача.md; final wardrobe take f3bbe79d",
-  "Final fight take 4a95b676 (Seedance 2.5, 720p, 9 s): prompt in Ключевые кадры/Сцена ссоры — 30.11/видео — промпты/ссора, 3 плана — финал, дубль 1 (…).txt",
-  "Sound: Монтажный лист — монтаж 15 and 16 (Epidemic Sound ids 2ff23eaf, 15ebf44b, fd3d4372, a949f9b5, 5901c1e9, a4ba4258 and others)",
-  "Topaz 4K, Higgsfield 4faefa63, 29 credits, patch 44:04, color jump 49:18: Аниматик/07 — Кухня и объятие/Вывод монтажа 13/Topaz/Итог — Topaz 4K на весь ролик (06.12).md",
-  "Mood board 29 Nov: Мудборд/Слова-гвозди — мудборд v2.jpg",
-  "Kitchen and living room sheets: Итоговые карты/03д — Кухня, общая карта.png, 04б — Гостиная, свет первого кадра.png",
-  "Music: The Fray, How to Save a Life, file Перенос в Cinema Studio/01 — Монтаж и сценарий/Музыка/Песня The Fray - How To Save A Life [ backingtrackx.com ].mp3"
- ]
+ "edit": "Cut in DaVinci Resolve at 24 fps over 16 timeline versions; the final runs 1455 frames, 60.6 s. The shouted lines and the crying are the generations' own audio; water, footsteps, cloth, the nails on the counter and the plasters were added from the Epidemic Sound library inside Higgsfield and placed frame by frame. The master was upscaled with Topaz to 2880x2160 through Higgsfield for 29 credits, with one patch at 44:04 that removed stray nail marks and a color fix at the cut at 49:18."
 }
