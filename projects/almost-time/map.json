@@ -1,0 +1,129 @@
+{
+  "slug": "almost-time",
+  "stats": [
+    ["30", "versions of the edit timeline"],
+    ["69", "video generations"],
+    ["50", "image generations for characters, props, locations and frames"],
+    ["10", "AI sound layers behind the ticking"],
+    ["6", "days from the first image to submission"]
+  ],
+  "groups": [
+    {
+      "title": "Characters",
+      "note": "One hero, designed as a three-panel sheet and kept the same in every shot by giving the video model only this sheet.",
+      "items": [
+        {"img": "old-man-sheet.jpg", "label": "Old man, character sheet", "note": "Seedream 5.5. A fictional 78-year-old pensioner: front, back and close-up on a grey backdrop."},
+        {"img": "old-man-sheet-masked.jpg", "label": "Same sheet, small face painted out", "note": "My rule: the tiny faces on full-body panels confuse the video model, so only the close-up keeps a face."},
+        {"img": "old-man-suit-rejected.jpg", "label": "Funeral suit, rejected", "note": "First try, an edit in Nano Banana 2.1. Rejected on day one."},
+        {"img": "old-man-suit-approved.jpg", "label": "Funeral suit, approved", "note": "Remade in Seedream 5.5 from the original sheet. New looks of the hero were only made this way after that."}
+      ]
+    },
+    {
+      "title": "Locations",
+      "note": "A grey, quiet house: kitchen, bedroom and the wall of family photos next to the wardrobe.",
+      "items": [
+        {"img": "kitchen.jpg", "label": "Kitchen", "note": "Generated in Soul 2.0, then edited: portrait and phone removed, all portraits moved to the bedroom."},
+        {"img": "bedroom.jpg", "label": "Bedroom, layout pass 5", "note": "Fifth version: wardrobe right behind the door, phone and lamp by the iron bed."},
+        {"img": "photo-wall.jpg", "label": "Photo wall and wardrobe", "note": "His late wife with a black ribbon in the centre. He touches her portrait before he opens the wardrobe with the suit."}
+      ]
+    },
+    {
+      "title": "Props",
+      "note": "The timer is the only saturated colour in the film, lime #D1FE17 taken from the contest page.",
+      "items": [
+        {"img": "timer-first-design.jpg", "label": "Timer, first design", "note": "Nano Banana 2.1. Seamless and softly glowing, too perfect for his world. The small arrow did not read on screen."},
+        {"img": "timer-final.jpg", "label": "Timer, final design", "note": "Seedream 5.5. Every tick lit and one thick glowing hand, so the countdown reads even in a wide shot."},
+        {"img": "timer-zero-rejected.jpg", "label": "Timer at zero, rejected", "note": "The hand is on zero, but the model dropped the \"0\" numeral."},
+        {"img": "timer-zero-approved.jpg", "label": "Timer at zero, approved", "note": "Redone for 1.5 credits. Part of a set of hand positions used across the film."},
+        {"img": "tag-rejected.jpg", "label": "Paper tag, old text", "note": "\"Until the most important moment of your life\" was cut. The image stayed only as the parcel in the mailbox shot."},
+        {"img": "tag-approved.jpg", "label": "Paper tag, final text", "note": "\"IT'S ALMOST TIME.\" This one image also fixed the box, the twine and the tag for every later shot."}
+      ]
+    },
+    {
+      "title": "Key frames",
+      "note": "Stills used as start frames for video shots, and what the shots became in the film.",
+      "items": [
+        {"img": "pit-start-frame.jpg", "label": "Start frame, the pit at night", "note": "Seedream 5.5 still with no man and no spade. It opens a 5-second Happy Wan shot that is in the final cut."},
+        {"img": "window-first-frame.jpg", "label": "Start frame, the window after the storm", "note": "Frame 0 of an earlier ending take, reused as the exact first frame of the one-take ending."},
+        {"img": "final-mailbox.jpg", "label": "In the film: the mailbox", "note": "Shot from inside the mailbox with a locked-off camera. The lime light leaks from under the lid."},
+        {"img": "final-storm.jpg", "label": "In the film: the storm", "note": "He digs the timer out in the rain. One mark is left before zero."},
+        {"img": "final-phone.jpg", "label": "In the film: the call", "note": "The only words in the film come from the phone, with an English subtitle as the contest rules require."}
+      ]
+    },
+    {
+      "title": "Process",
+      "note": "Tests, checks and fixes between the first take and the final render.",
+      "items": [
+        {"img": "one-shot-test.jpg", "label": "Whole story in one 45-second test", "note": "Happy Wan, 480p, 10 shots with hard cuts from 3 references. All 9 cuts landed on the planned seconds."},
+        {"img": "take-grid-box.jpg", "label": "Frame grid of one take", "note": "Every take was checked as a grid of frames before it went on the timeline. Here: the box scene, take v8."},
+        {"img": "timer-color-before.jpg", "label": "Timer colour across scenes, before grading", "note": "The glow drifted from lime (69-74 degrees hue) to mint (up to 110). A 3D LUT brought every scene to 72-75."},
+        {"img": "ghosts-speedwarp.jpg", "label": "Rejected in-between frames", "note": "Interpolating to 24 fps doubled fast objects like the hammer and hands. Such frames were dropped or replaced by a repeat."},
+        {"img": "topaz-compare.jpg", "label": "Upscale test", "note": "Face and dial: source, Topaz without denoise, Topaz after denoise. I chose no denoise for the whole film."},
+        {"img": "cover.jpg", "label": "Cover", "note": "A frame from the mailbox shot with the title and the contest watermark. Picked from two layouts."}
+      ]
+    }
+  ],
+  "process": [
+    {
+      "title": "Idea",
+      "text": "The brief was to show something green on screen. A lonely old man gets a green kitchen timer by mail, decides it counts down to his death and fights it. At zero he is alive and the phone rings: his great-granddaughter has just been born.",
+      "img": "tag-approved.jpg"
+    },
+    {
+      "title": "Look and assets",
+      "text": "The house stays in faded greys and browns, and the timer is the only saturated thing in it. The hero, the timer and the rooms were made first as stills in Seedream 5.5, Soul and Nano Banana. On the hero's sheet the small faces were painted out so the video model takes the face from the close-up only.",
+      "img": "old-man-sheet-masked.jpg"
+    },
+    {
+      "title": "Test and story beats",
+      "text": "The whole plot was first shot as one 45-second Happy Wan test with 10 hard cuts. It held the face and the timer but played as a set of shots, not a story. I rewrote it as beats (goal, action, what got worse) and set a camera rule: handheld for the old man, a locked-off tripod for the timer.",
+      "img": "one-shot-test.jpg"
+    },
+    {
+      "title": "Shots",
+      "text": "Each beat became its own Happy Wan generation, first at 480p, then redrawn at 720p. Some shots start from a prepared still, like the empty pit at night. The ending took the most attempts: takes were rejected for smoke from the word \"haze\" in the prompt, two tears at once and jumps between cuts. The final ending is one 18-second take written by the rule \"describe what he hides, not the emotion\".",
+      "img": "pit-start-frame.jpg"
+    },
+    {
+      "title": "Finishing",
+      "text": "The cut went through 30 timeline versions in DaVinci Resolve. A 3D LUT holds the timer at one lime across all scenes. The film was upscaled to 1080p in Topaz and brought to 24 fps; in-between frames that showed ghosting were checked by eye and dropped.",
+      "img": "ghosts-speedwarp.jpg"
+    },
+    {
+      "title": "Sound",
+      "text": "There is no music score. The ticking was built by script from the timer's own click in a Happy Wan take and 10 layers from Seed Audio 1.5 and Mirelo: it lands on the cuts and the hammer blows, speeds up in the storm and slows when he presses the timer to his face.",
+      "img": "final-storm.jpg"
+    }
+  ],
+  "edit": "Edited and graded in DaVinci Resolve over 30 timeline versions, to exactly 90.0 seconds (2160 frames at 24 fps, 16:9). A harsh review of version 20 cut a hammer insert, a jump in the garden and the tears at the end. Sound is AI only: the ticking acts as the film's clock instead of a score, the old man's short laugh was taken from another take and separated from its music, and the granddaughter's line on the phone has an English subtitle.",
+  "sources": [
+    "D:/SMM/Свои проекты/Hakaton Run-time/Ноль.md: working file. Story and lime #D1FE17 (top); asset table with generation ids and models (section 'Ассеты, что есть и чего нет'); masked-face rule and Seedream rule (same section); one-shot test 1f5f1788, 45 s, 10 shots, 9 cuts on planned seconds (section 'Тест одним шотом'); beats and camera rule (section 'Версия 4'); endings v9-v12 and the 'hide, not name' rule (sections 'Финал v9' to 'Финал v11'); review of v20 (section 'Разбор монтажа v20'); LUT and hue 69-110 to 72-75 (section 'Таймлиния v23'); ghosts and Topaz 1080p (sections 'Таймлиния v25', 'Таймлиния v27'); ticking v2-v7 and 10 layers (section 'Таймлиния v27', шестой заход); final timeline 'Ноль - сборка v30 титры в 90 с', 2160 frames = 90.0 s; laugh separated with BS-Roformer (section 'Концовка')",
+    "D:/SMM/Свои проекты/Hakaton Run-time/Публикация.md: final file, rules check, models used, submission 12.12.2026",
+    "D:/SMM/Свои проекты/Hakaton Run-time/Препродакшен_v6.md: story intent",
+    "Higgsfield Contest Project 900ca60d-f39e-46c2-9581-bf6983a888ac, folder 'Almost time': 131 generation jobs listed on 15.12.2026 = 69 completed video (64 happy_wan, 2 seedance_2_5, 2 seedance_2_0, 1 seedance_2_5_flash), 50 images, 10 audio, 2 failed video; first job 88f1984b at 2026-12-07 16:04 UTC; 10 audio jobs in folder 'sound' 479672f2 (seed_audio_1_5 x5, mirelo_text_to_audio x5)",
+    "Higgsfield review status in the project: approved 7ea66e13 (sheet), ad9b4255 (suit), fb792e23 (kitchen), 4b4264ce (photo wall), 152ed125 (timer final), a8a29750 (tag); rejected 93b9815b (timer zero without 0), 7829c82e (old tag), 5d71f1d5 (first timer, replaced)",
+    "old-man-sheet.jpg: ассеты/дед_лист.webp, Higgsfield 7ea66e13, Seedream 5.5",
+    "old-man-sheet-masked.jpg: ассеты/дед_лист_лицо_закрашено.png, upload 2980ba5b",
+    "old-man-suit-rejected.jpg: ассеты/старое/дед_в_костюме_лист.png, Higgsfield 3cea68f2, Nano Banana 2.1",
+    "old-man-suit-approved.jpg: ассеты/дед_в_костюме_лист_seedream.png, Higgsfield ad9b4255, Seedream 5.5",
+    "kitchen.jpg: ассеты/кухня_чистая.png, Higgsfield fb792e23 (edit of Soul 2.0 kitchen 28c8243b)",
+    "bedroom.jpg: ассеты/спальня_v5.png, Higgsfield 70c85d1d",
+    "photo-wall.jpg: ассеты/стена_с_фото_и_шкаф_v2.png, Higgsfield 4b4264ce",
+    "timer-first-design.jpg: ассеты/таймер_неземной.png, Higgsfield 5d71f1d5, Nano Banana 2.1",
+    "timer-final.jpg: ассеты/таймер_финал_v1.png, Higgsfield 152ed125, Seedream 5.5",
+    "timer-zero-rejected.jpg: ассеты/старое/таймер_стрелка_0_брак_без_нуля.png, Higgsfield 93b9815b",
+    "timer-zero-approved.jpg: ассеты/таймер_стрелка_0.png, Higgsfield eb75dfed, 1.5 credits",
+    "tag-rejected.jpg: ассеты/старое/бирка_until_the_most.png, Higgsfield 7829c82e",
+    "tag-approved.jpg: ассеты/бирка_its_almost_time.png, Higgsfield a8a29750",
+    "pit-start-frame.jpg: ассеты/яма_ночь_без_деда_seedream55_v4.png, Higgsfield fd2481ba; shot ee9c5ae4 = a7_yama in the final edit list (Ноль.md line ~1890)",
+    "window-first-frame.jpg: ассеты/финал_v9/кадр_окно_v8_0.png, media 6e5e1de5; Image 1 of prompt промпты/ч06_финал_v12_скрывает_happywan.txt, take 512813b7",
+    "final-mailbox.jpg, final-storm.jpg: frames at 1.5 s and 66 s of рендер/ALMOST_TIME_v30_web.mp4",
+    "final-phone.jpg: тесты/титры/davinci_v30_субтитр.png",
+    "one-shot-test.jpg: 9 frames from тесты/ноль_тест_одним_шотом_480p.mp4, Higgsfield 1f5f1788",
+    "take-grid-box.jpg: тесты/разбор/v8_grid.jpg",
+    "timer-color-before.jpg: монтаж/цвет/таймер_во_всех_сценах_до.png",
+    "ghosts-speedwarp.jpg: монтаж/скрипты/topaz_24кс/призраки_speedwarp_пример.png",
+    "topaz-compare.jpg: тесты/topaz_fps/коробка_тест/сравнение_topaz_коробка.png (Topaz jobs 074c8fbd, 14d87a99)",
+    "cover.jpg: превью/превью_ящик_A.jpg"
+  ]
+}

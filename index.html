@@ -102,6 +102,36 @@ ol.steps{list-style:none;margin:40px 0 0;padding:0}
 .appr .ex{font-size:15px;color:var(--mute);border-left:2px solid var(--acc);padding-left:14px;margin:0}
 .appr .ex b{color:var(--ink);font-weight:500}
 @media(max-width:900px){.appr li{grid-template-columns:minmax(0,1fr)}}
+.mapbtn{display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:32px;padding:18px 0;background:none;border:0;border-block:1px solid var(--rule);color:var(--ink);font:800 clamp(24px,2.4vw,34px)/1 "Big Shoulders Display",sans-serif;text-transform:uppercase;cursor:pointer;text-align:left}
+.mapbtn span{color:var(--acc);font-size:1.3em;transition:transform .25s}
+.mapbtn[aria-expanded=true] span{transform:rotate(45deg)}
+.mapbtn:hover{color:var(--acc)}
+.mapbtn:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.pmap{padding:36px 0 10px}
+.pmap .num{margin:0 0 48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px 32px}
+.pmap .num span{display:block;max-width:16em}
+.pmap h4.gt{font:800 clamp(30px,3vw,44px)/.9 "Big Shoulders Display",sans-serif;text-transform:uppercase;margin:0}
+.pmap .gn{color:var(--mute);margin:8px 0 18px;max-width:70ch}
+.path{list-style:none;margin:0 0 56px;padding:0;counter-reset:p}
+.path li{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) minmax(0,260px);gap:12px 36px;padding:20px 0;border-top:1px solid var(--rule);counter-increment:p;align-items:start}
+.path li h5{margin:0;font:800 28px/1 "Big Shoulders Display",sans-serif;text-transform:uppercase}
+.path li h5::before{content:counter(p,decimal-leading-zero);display:block;color:var(--acc);font-size:20px;margin-bottom:6px}
+.path li p{margin:0}
+.path img{width:100%;border-radius:2px;cursor:zoom-in;display:block}
+.board{columns:4 220px;column-gap:14px;margin-bottom:52px}
+.board figure{break-inside:avoid;margin:0 0 18px}
+.board img{width:100%;display:block;border-radius:2px;background:#000;cursor:zoom-in}
+.board figcaption{font-size:14px;margin-top:8px}
+.board figcaption b{display:block;font-weight:600}
+.board figcaption span{color:var(--mute)}
+.board figure.no b{color:var(--mute);text-decoration:line-through;text-decoration-color:#b5523b}
+.pmap .ed{border-top:2px solid var(--ink);padding-top:18px;display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:12px 36px}
+.pmap .ed p{margin:0}
+@media(max-width:800px){.path li,.pmap .ed{grid-template-columns:minmax(0,1fr)}.path img{max-width:320px}}
+#lb{position:fixed;inset:0;z-index:20;background:rgba(8,8,7,.94);display:grid;place-items:center;padding:4vw;cursor:zoom-out}
+#lb[hidden]{display:none}
+#lb img{max-width:100%;max-height:82vh;display:block;margin:auto}
+#lb p{color:var(--ink);text-align:center;margin:14px auto 0;max-width:70ch}
 footer{margin-top:clamp(110px,12vw,180px);padding-block:clamp(48px,6vw,90px);border-top:1px solid var(--rule)}
 footer h2{font-size:clamp(64px,10vw,150px)}
 </style>
@@ -139,7 +169,7 @@ footer h2{font-size:clamp(64px,10vw,150px)}
    <p>Before the first prompt I stay with the idea until I know what the scene is really about and how it should feel. I collect references from real films, write the beats, and go through the script for the usual AI habits: no greeting, no explaining, the emotion carried by action. For acting I take clips from live-action films and transfer their timing onto my characters.</p>
    <p class="ex"><b>Words Like Nails:</b> the husband’s shout is timed from a real film performance, beat for beat. <b>Hamster Power</b> started from a university paper on how much power a hamster makes.</p></div></li>
   <li><span class="no">02</span><h3>Spend credits on the screen, not on retries</h3><div>
-   <p>Paid generations are the expensive part, so the cheap decisions come first. Camera moves and rooms are blocked in Blender, prompts are tested on free image models, and every shot is generated one at a time and checked before the next one. Shots stay under 8 seconds and start from an approved frame: long takes in one generation fall apart. When a take has a flaw, I fix it in the edit with a cut, a mask or an upscale. A regeneration usually comes out worse.</p>
+   <p>Paid generations are the expensive part, so the cheap decisions come first. Camera moves and rooms are blocked in Blender, prompts are tested on free image models, and every shot is generated one at a time and checked before the next one. Shots stay short and start from an approved frame: long takes in one generation fall apart. When a take has a flaw, I fix it in the edit with a cut, a mask or an upscale. A regeneration usually comes out worse.</p>
    <p class="ex"><b>Game Night:</b> two regenerations were worse than the first take, so the first one stayed and a missing sleeve was painted back with a mask.</p></div></li>
   <li><span class="no">03</span><h3>Assets first, then scenes</h3><div>
    <p>Every character gets a sheet before any scene is shot: face, outfit, proportions, built from real photos when it is a real person. Every location gets a map of its rooms and angles, attached to each generation so the room does not drift. Then I check continuity the way a script supervisor would: light direction and colour measured in numbers and matched shot to shot, clothes kept free of fine patterns that flicker, every still checked for the 8-pixel grid some image models leave behind.</p>
@@ -226,14 +256,14 @@ const films=[
  {f:'stay',t:'Stay',spec:'73 s · 16:9 · Dec 2026',
   log:'A needle stitches a city split in two. A lime-green thread runs from the embankment to an apartment where someone is packing.',
   why:'The second film I made during the Higgsfield RUN:TIME hackathon.',
-  did:'Script and direction. Every camera move blocked first in a Blender previs (nine camera passes), references in Seedream, then generated shot by shot.',
+  did:'Script and direction. Every camera move blocked first in a Blender previs (seven camera passes and two needle studies), references in Seedream, then generated shot by shot.',
   how:'The whole film hangs on one match cut: a kiss turns into a wedding photo held by someone else.',
   tools:'Seedream 5.5 · Happy Wan · Happy Wan Prime · Seedance 2.5 · Topaz · DaVinci Resolve'},
  {f:'words-like-nails',q:true,t:'Words Like Nails',spec:'61 s · 4:3 · 4K · Nov–Dec 2026',
   log:'A 3D animated parable. A husband shouts, and his words fly out as nails.',
   why:'My own short, made to see whether AI animation can carry a real emotional scene.',
-  did:'Story, look, every shot and the edit. The acting was transferred from live film clips onto the characters.',
-  how:'The first attempt, a 30-second scene in one generation, fell apart. I rebuilt it as short shots under 8 seconds, each from its own start frame, and cut them on the beat.',
+  did:'Story, look, every shot and the edit. The acting was broken down frame by frame from live film clips and rebuilt on the characters.',
+  how:'The first attempt, a 30-second scene in one generation, fell apart. I rebuilt it as short takes, each from its own start frame, and cut them on the beat.',
   tools:'Seedance 2.5 · Genjutsu · Nano Banana Pro · GPT Image · Elements · DaVinci Resolve',
   num:[['72k','views on Facebook'],['1,586','likes'],['92.5%','of Instagram engagement from non-followers']],
   link:['Reel on Instagram','https://www.instagram.com/reel/DgmsKdBBQNq/']},
@@ -241,7 +271,7 @@ const films=[
   log:'A video game parody starring me. I drop a bag of money, pick it up, and there is more money in it. Again. Nobody saw that.',
   why:'My own experiment: can I put myself into a game world and keep my face and my voice?',
   did:'Character sheet from my real photos, voice timbre from my own recording, lines in English. The game HUD (money counter, wanted stars, minimap) built in After Effects with a script.',
-  how:'The minimap and the interface font were rebuilt from scratch to match the game look.',
+  how:'The digits of the interface font were redrawn from scratch, twelve glyphs in all. The HUD was laid over 14 shots, and the BUSTED card closes the joke.',
   tools:'Seedance 2.5 Reference and Flash · MAGI · Seed Audio 1.5 · After Effects · Topaz 4K · DaVinci Resolve'}
 ];
 const story=x=>`<div class="pad w"><div class="cap">
@@ -249,7 +279,10 @@ const story=x=>`<div class="pad w"><div class="cap">
  <div><p class="log">${esc(x.log)}</p>
  <dl><dt>Why</dt><dd>${esc(x.why)}</dd><dt>What I did</dt><dd>${esc(x.did)}</dd><dt>Craft</dt><dd>${esc(x.how)}</dd><dt>Tools</dt><dd>${esc(x.tools)}</dd></dl>
  ${x.link?`<p class="more"><a href="${esc(x.link[1])}">${esc(x.link[0])}</a></p>`:''}</div>
-</div></div>`;
+</div>
+<button class="mapbtn" type="button" data-map="${esc(x.f)}" aria-expanded="false" aria-controls="map-${esc(x.f)}">Open the project map<span aria-hidden="true">+</span></button>
+<div class="pmap" id="map-${esc(x.f)}" hidden></div>
+</div>`;
 const frame=x=>`${vid(x.f,x.pos,x.t)}<span class="hint">Click for sound</span>`;
 
 document.querySelector('[data-film="almost-time"]').innerHTML=frame(films[0]);
@@ -293,6 +326,36 @@ const anim=[
  ['pik-02','Pik: Wrong Eyes','18 s','Pik waves at a barreleye fish’s “eyes”. They are its nostrils.']
 ];
 document.getElementById('anim').innerHTML=anim.map(a=>`<div>${vid(a[0],0,a[1])}<h4>${esc(a[1])}</h4><p>${esc(a[2])}</p><p style="margin-top:6px">${esc(a[3])}</p></div>`).join('');
+
+// project maps: loaded from projects/<slug>/map.json when opened
+const lb=document.createElement('div');lb.id='lb';lb.hidden=true;lb.setAttribute('role','dialog');lb.setAttribute('aria-label','Image');
+lb.innerHTML='<div><img alt=""><p></p></div>';document.body.append(lb);
+const lbClose=()=>{lb.hidden=true};
+lb.addEventListener('click',lbClose);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lbClose()});
+const drawMap=(m,dir)=>{
+ const im=(f,alt)=>`<img src="${dir}${esc(f)}" alt="${esc(alt)}" loading="lazy" data-cap="${esc(alt)}">`;
+ const stats=m.stats?.length?`<div class="num">${m.stats.map(s=>`<div><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join('')}</div>`:'';
+ const path=m.process?.length?`<h4 class="gt">The path</h4><p class="gn">From the idea to the final cut.</p><ol class="path">${m.process.map(p=>`<li><h5>${esc(p.title)}</h5><p>${esc(p.text)}</p>${p.img?im(p.img,p.title):'<span></span>'}</li>`).join('')}</ol>`:'';
+ const groups=(m.groups||[]).map(g=>`<h4 class="gt">${esc(g.title)}</h4>${g.note?`<p class="gn">${esc(g.note)}</p>`:''}<div class="board">${g.items.map(i=>`<figure${/rejected/i.test(i.label)?' class="no"':''}>${im(i.img,i.label+(i.note?'. '+i.note:''))}<figcaption><b>${esc(i.label)}</b><span>${esc(i.note||'')}</span></figcaption></figure>`).join('')}</div>`).join('');
+ const ed=m.edit?`<div class="ed"><h4 class="gt">The edit</h4><p>${esc(m.edit)}</p></div>`:'';
+ return stats+path+groups+ed;
+};
+document.addEventListener('click',async e=>{
+ const img=e.target.closest('.pmap img');
+ if(img){lb.querySelector('img').src=img.src;lb.querySelector('img').alt=img.alt;lb.querySelector('p').textContent=img.dataset.cap||'';lb.hidden=false;return}
+ const b=e.target.closest('.mapbtn');if(!b)return;
+ const box=document.getElementById('map-'+b.dataset.map);
+ const open=b.getAttribute('aria-expanded')!=='true';
+ b.setAttribute('aria-expanded',open);b.firstChild.textContent=open?'Close the project map':'Open the project map';
+ box.hidden=!open;
+ if(open&&!box.dataset.done){
+  box.textContent='Loading…';
+  try{const dir=`projects/${b.dataset.map}/`;const m=await (await fetch(dir+'map.json')).json();box.innerHTML=drawMap(m,dir);box.dataset.done=1}
+  catch(err){box.textContent='The map could not load. Try again later.'}
+ }
+ if(!open)b.scrollIntoView({block:'nearest'});
+});
 
 const all=[...document.querySelectorAll('video')];
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;

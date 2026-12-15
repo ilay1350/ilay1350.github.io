@@ -1,0 +1,218 @@
+{
+ "slug": "arrest-for-a-glitch",
+ "stats": [
+  [
+   "16",
+   "video generations on Higgsfield: 15 Seedance 2.5, 1 Seedance 2.5 Flash"
+  ],
+  [
+   "160 s",
+   "of generated video for a 33 s film"
+  ],
+  [
+   "14",
+   "shots before the BUSTED card"
+  ],
+  [
+   "12",
+   "glyphs redrawn for the HUD font: $, 0 to 9 and a comma"
+  ],
+  [
+   "17 h",
+   "from the first generation to the 1080p master"
+  ]
+ ],
+ "groups": [
+  {
+   "title": "Character",
+   "note": "One approved sheet of me, built on my real photos, went into every generation as the identity reference.",
+   "items": [
+    {
+     "img": "character-sheet.jpg",
+     "label": "Character sheet, sport look",
+     "note": "Face from a Seedream 5.5 sheet made on my real photos, approved Nov 26. Black tee, grey joggers, yellow watch strap."
+    }
+   ]
+  },
+  {
+   "title": "Location",
+   "note": "The motel lot was never designed as a separate image: it was written into the prompt, and frames from the first take became the references for every reshoot.",
+   "items": [
+    {
+     "img": "location-motel-lot.jpg",
+     "label": "Vice City motel lot",
+     "note": "Pink two-storey motel, palms, turquoise vending machine, white 1980s sedan. Written in text, from take 1."
+    },
+    {
+     "img": "location-plate-wheel.jpg",
+     "label": "Start frame at the wheel",
+     "note": "Frame from take 1 used as the first frame for the bag reshoot."
+    },
+    {
+     "img": "prop-bag-cash.jpg",
+     "label": "Inside the bag",
+     "note": "Reference for the lining, brass zip and banded bills, passed as the second image."
+    }
+   ]
+  },
+  {
+   "title": "HUD",
+   "note": "Every shot was generated with the top-right corner left calm, so the game interface could be laid on top in After Effects.",
+   "items": [
+    {
+     "img": "hud-off.jpg",
+     "label": "Without HUD",
+     "note": "Clean edit at the headlight, 15.5 s."
+    },
+    {
+     "img": "hud-on.jpg",
+     "label": "With HUD",
+     "note": "Same frame: money counter, stash bag icon, minimap."
+    },
+    {
+     "img": "hud-corner-stars-counter.jpg",
+     "label": "Wanted stars and counter",
+     "note": "The counter drops to $0 when the bag comes up empty, the stars light up as the police arrive."
+    },
+    {
+     "img": "hud-font.jpg",
+     "label": "Rebuilt numerals",
+     "note": "Vice HUD Numerals Study: 12 glyphs redrawn from game frames. The script falls back to a glyph atlas if the font is missing."
+    },
+    {
+     "img": "watch-stars-before-after.jpg",
+     "label": "Stars on the watch",
+     "note": "Plain watch face in the generation, wanted stars composited under the glass with a notification beep."
+    },
+    {
+     "img": "busted-early-vs-final.jpg",
+     "label": "BUSTED card, early and final",
+     "note": "First version in Impact, final lettering closer to the game, on a blue freeze frame."
+    }
+   ]
+  },
+  {
+   "title": "Key frames",
+   "note": "Seven lines in English, one bag, one parking lot.",
+   "items": [
+    {
+     "img": "key-01-a-thousand-bucks.jpg",
+     "label": "A thousand bucks? Seriously?",
+     "note": "The film opens on the bag, no establishing shot."
+    },
+    {
+     "img": "key-02-no-way.jpg",
+     "label": "No way.",
+     "note": "Shot from inside the bag."
+    },
+    {
+     "img": "key-03-nobody-saw-that.jpg",
+     "label": "Nobody saw that.",
+     "note": "Counter at $1,000,000, eyes to the lens."
+    },
+    {
+     "img": "key-04-police.jpg",
+     "label": "Police arrive",
+     "note": "The bag is empty, the counter is back at $0."
+    },
+    {
+     "img": "key-05-one-more-time.jpg",
+     "label": "Can I crouch one more time?",
+     "note": "Last line before the BUSTED card."
+    }
+   ]
+  },
+  {
+   "title": "Process",
+   "note": "Most of the work went into single beats: the drops at the wheel, the Again series at the headlight and faces in motion.",
+   "items": [
+    {
+     "img": "take-1-vs-take-2-rejected.jpg",
+     "label": "Take 1 and take 2 (rejected)",
+     "note": "Take 1 became the spine of the edit. Take 2 put me dead centre and frontal, so it was dropped."
+    },
+    {
+     "img": "headlight-tries.jpg",
+     "label": "Tries at the headlight",
+     "note": "Four of the 5 to 6 s tries for the Again series: Seedance 2.5 and one Flash."
+    },
+    {
+     "img": "face-cleanup-source-vs-1080p.jpg",
+     "label": "Face cleanup",
+     "note": "Top: the arrest shot in the edit. Bottom: the same frames from a Seedance 2.5 1080p pass over the whole cut."
+    },
+    {
+     "img": "topaz-before-after.jpg",
+     "label": "Topaz, before and after",
+     "note": "720p master (left) and Topaz 4K (right). The gain is modest: beard and skin texture."
+    },
+    {
+     "img": "grade-before-after.jpg",
+     "label": "Grade",
+     "note": "Topaz output (left) and the published grade (right)."
+    }
+   ]
+  }
+ ],
+ "process": [
+  {
+   "title": "Idea",
+   "text": "A video game money glitch done in real life: I drop a bag, pick it up, and there is more money inside. The first prompt laid out 24 s in 13 beats with seven English lines, and asked to keep the top-right corner of every shot calm for a money counter in post.",
+   "img": "key-01-a-thousand-bucks.jpg"
+  },
+  {
+   "title": "Me as the lead",
+   "text": "My approved character sheet went in as the identity reference. A 15 s sample of my own voice went in as the timbre reference, with a note that it is a flat Russian recording and only the timbre should carry over into English lines.",
+   "img": "character-sheet.jpg"
+  },
+  {
+   "title": "Three full takes",
+   "text": "Three 24 s takes on Seedance 2.5 at 720p with sound. Take 1 had the best framing and became the spine; take 2 was frontal and symmetrical and was dropped; take 3 gave the voice performance.",
+   "img": "take-1-vs-take-2-rejected.jpg"
+  },
+  {
+   "title": "Reshooting beats",
+   "text": "Weak moments were regenerated as short shots with frames from take 1 as start images: the bag growing at the wheel, the Again series at the headlight (video edit, 480p and 720p tries, one Flash take) and the last drop when the bag comes up light. Eight tries went into the headlight alone.",
+   "img": "headlight-tries.jpg"
+  },
+  {
+   "title": "HUD and sound",
+   "text": "A JSX script builds the After Effects comp: the counter is a Slider with Hold keys and an expression that formats it as dollars, plus stars, minimap, stash bag icon and the BUSTED card. Seed Audio 1.5 made a 25 s track for the edit in my timbre; the native Seedance lines No way and Again went back in where they sounded better.",
+   "img": "hud-on.jpg"
+  },
+  {
+   "title": "Finish",
+   "text": "Faces were cleaned with a Seedance 2.5 1080p pass over the 30 s cut, plus a short MAGI pass on the arrest shot. Then Topaz to 4K with the HUD and watch masked back in from the original, a grade with 11 per-scene LUTs and the 1080p export.",
+   "img": "face-cleanup-source-vs-1080p.jpg"
+  }
+ ],
+ "edit": "Cut in DaVinci Resolve at 24 fps: take 1 as the spine, single beats swapped for reshoots at the wheel and the headlight, 14 shots in 29 s and a 4 s BUSTED card on a blue freeze frame. Sound is a Seed Audio 1.5 track (dialogue in my timbre, street ambience) with native Seedance lines put back for No way and Again, plus a watch beep when the stars light up. The HUD was composited from After Effects renders with alpha, then the picture went through Topaz 4K and a grade with 11 LUTs, one per scene.",
+ "sources": [
+  "Higgsfield c3a13d8e-f954-4014-ac84-cdaf13d622d3 (take 1, Seedance 2.5, 24 s, 720p, character sheet as @Image1)",
+  "Higgsfield d3b09888-b11c-4e50-a5a3-2ce8b4f61999 (take 2, 24 s, with voice sample a5cd985c)",
+  "Higgsfield bf05fe91-46b5-40c4-9b99-2e85fd440d8c (take 3, 24 s, prompt v4)",
+  "Higgsfield 5b64a245, 19db1aee, 0f5f998a, c463baf5, 53a994eb (beat reshoots, Seedance 2.5, 4 to 6 s)",
+  "Higgsfield 516fbdf1, 034771c2 (Seedance 2.5 video edit, Again at the headlight, 720p and 480p)",
+  "Higgsfield a45263d6, a1178580, 60ebfb16, 118fc863 (headlight tries, 5 s) and e1433b7a (Seedance 2.5 Flash, 6 s)",
+  "Higgsfield 8ca414b9-1089-422b-af90-cbf7690831fd (Seedance 2.5, 30 s, 1080p, whole cut as @Video1)",
+  "Higgsfield 3840a60f-0575-444a-a9c1-368ebf3e8c7d (Seed Audio 1.5, 25.2 s)",
+  "Higgsfield e7c8bfed-117d-4595-8850-d00631dbb0f4 (Topaz video, prob-4, 1280x720 to 3840x2160)",
+  "Generation count and 160 s: sum of durations of the 16 video jobs above (24+24+24+4+6+4+4+6+5+5+5+5+6+4+4+30)",
+  "17 h: first job c3a13d8e at 05:54 local, file 'Финал/Арест за глитч — к публикации 1080p.mp4' written 23:02 the same day (Dec 4)",
+  "14 shots: ffmpeg scdet (threshold 12) on 'Финал/Арест за глитч — к публикации 1080p.mp4', 14 cuts, the last one at 29.17 s into the BUSTED freeze; film length 33.42 s",
+  "D:/SMM/Свои проекты/Арест за глитч/Промпт Seedance.txt (13 beats, 7 lines, calm top-right corner)",
+  "D:/SMM/Свои проекты/Арест за глитч/Промпт v4 — по образцу, под Илью.txt (voice sample note)",
+  "D:/SMM/Свои проекты/Арест за глитч/After Effects — счётчик и BUSTED/Без повторов/Собрать счётчик и BUSTED.jsx (Slider with Hold keys, expression, stars, minimap, icon, BUSTED)",
+  "D:/SMM/Свои проекты/Арест за глитч/After Effects — счётчик и BUSTED/Без повторов/Источники.txt (minimap from GTA VI footage, icon, font reconstruction)",
+  "D:/SMM/Свои проекты/Арест за глитч/After Effects — счётчик и BUSTED/Без повторов/Медиа/Цифры интерфейса.png (12-glyph atlas, 32x672) and Vice HUD Numerals Study.ttf",
+  "D:/SMM/Свои проекты/Арест за глитч/After Effects — счётчик и BUSTED/Без повторов/Синхрон/Родной No way/ (native No way line)",
+  "D:/SMM/Свои проекты/Арест за глитч/Финал/Арест за глитч — оригинальный Again 1080p.mp4 (native Again line)",
+  "D:/SMM/Свои проекты/Арест за глитч/Монтаж Resolve/Сборка с часами/Часы — сигнал уведомления.wav, Часы — звёзды под стеклом.mov",
+  "D:/SMM/Свои проекты/Арест за глитч/Монтаж Resolve/Постпродакшен по референсу/Цвет/ (11 .cube LUTs), Маска интерфейса и часов.mov",
+  "D:/SMM/Свои проекты/Арест за глитч/MAGI — дубль до BUSTED/03 Промпт MAGI.txt, Вставка у колеса/MAGI — арест и лицо — 4с без графики.mp4",
+  "D:/SMM/Свои проекты/Арест за глитч/Монтаж Resolve/Чистка артефактов/Арест — исходник и Seedance 1080p.jpg",
+  "D:/SMM/Свои проекты/Арест за глитч/After Effects — счётчик и BUSTED/Без повторов/Resolve/BUSTED — 28 кадров.mov, BUSTED.png",
+  "D:/SMM/Свои проекты/Карты персонажей/ИТОГ_листы/2_спорт_v2.png (same file as char_ilya_sport — лист.png), README.md there",
+  "C:/Users/TBG/.claude/projects/D--SMM-------/memory/skhodstvo-tolko-po-nastoyashchim-foto.md (face from real photos, approved Nov 26)"
+ ]
+}
