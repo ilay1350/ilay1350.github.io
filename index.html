@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ilay — AI films</title>
+<title>Ilia Shiriaev — AI films</title>
 <meta name="claude:search" content="A portfolio of short AI films, 3D animation and Reels editing, shown like a cinema: horizontal films play full width, vertical work sits in smaller grids. Each work comes with its story: why it was made, what was done, the tools and the numbers. Also a case study of an editing pipeline built on transcribed archive footage, services and contacts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,21 +24,27 @@ p{margin:0 0 .8em;max-width:62ch;text-wrap:pretty}
 video{display:block;width:100%;height:auto;background:#000;cursor:pointer}
 
 .bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:14px 4vw;background:var(--bg);border-bottom:1px solid var(--rule)}
-.bar>a:first-child{font:800 26px/1 "Big Shoulders Display",sans-serif;text-decoration:none}
+.bar>a:first-child{font:800 26px/1 "Big Shoulders Display",sans-serif;text-decoration:none;text-transform:uppercase}
 .bar nav{display:flex;gap:24px;overflow-x:auto;font-size:15px}
 .bar nav a{color:var(--mute);text-decoration:none;flex:none}.bar nav a:hover{color:var(--ink)}
 .btn{display:inline-block;flex:none;padding:10px 18px;border:1px solid var(--ink);border-radius:2px;text-decoration:none;font-weight:500;transition:background .2s,color .2s}
 .btn:hover,.btn.solid{background:var(--ink);color:var(--bg)}.btn.solid:hover{background:transparent;color:var(--ink)}
 @media(max-width:760px){.bar nav{display:none}}
 
-.wide{position:relative}
-.wide video{max-height:88vh;object-fit:cover}
-.wide.q video{aspect-ratio:4/3;max-height:none;width:min(100%,calc(88vh*4/3));margin-inline:auto}
+.wide{position:relative;width:min(92vw,1440px,calc(84vh*16/9));margin-inline:auto}
+.wide.q{width:min(92vw,1440px,calc(84vh*4/3))}
+.hero .wide{width:min(92vw,1440px,max(640px,calc((100vh - 380px)*16/9)))}
+.wide video{border-radius:2px}
 .hint{position:absolute;right:14px;bottom:12px;font-size:13px;color:#fff;background:rgba(0,0,0,.55);padding:4px 10px;border-radius:2px;pointer-events:none;transition:opacity .2s}
 .wide.on .hint{opacity:0}
-.hero h1{font-size:clamp(96px,17vw,260px);margin:-.43em 0 0 -.02em;position:relative;pointer-events:none}
-.heroinfo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:28px;align-items:start}
-.heroinfo .lede{font-size:clamp(20px,2vw,24px);line-height:1.4;margin:0}
+.hero{padding-top:clamp(28px,4vw,56px)}
+.heroinfo{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,24em);gap:20px clamp(20px,3vw,48px);align-items:center;margin-bottom:clamp(24px,3vw,40px)}
+.ava{width:clamp(88px,9vw,132px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;display:block}
+.hero h1{font-size:clamp(52px,7vw,112px)}
+.heroinfo .lede{font-size:clamp(18px,1.6vw,22px);line-height:1.4;margin:12px 0 0;max-width:40ch}
+.heroinfo .cta{margin-top:14px}
+@media(max-width:1000px){.heroinfo{grid-template-columns:auto minmax(0,1fr)}.heroinfo>.side{grid-column:1/-1}}
+@media(max-width:520px){.heroinfo{grid-template-columns:minmax(0,1fr)}}
 .cta{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:22px}
 .links{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:18px;font-size:15px;color:var(--mute)}
 
@@ -52,7 +58,7 @@ dt{color:var(--mute)}dd{margin:0}
 .num b{display:block;font:800 clamp(40px,4vw,56px)/1 "Big Shoulders Display",sans-serif;color:var(--acc)}
 .num span{font-size:13px;color:var(--mute)}
 .more{margin-top:16px;font-size:15px}
-@media(max-width:800px){.cap,.heroinfo{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:800px){.cap{grid-template-columns:minmax(0,1fr)}}
 
 .sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 40px;margin-top:clamp(110px,12vw,180px);padding-top:28px;border-top:1px solid var(--rule)}
 .sh h2{font-size:clamp(48px,6vw,92px)}
@@ -139,25 +145,25 @@ footer h2{font-size:clamp(64px,10vw,150px)}
 <body>
 
 <header class="bar">
- <a href="#top">ILAY</a>
+ <a href="#top">Ilia Shiriaev</a>
  <nav aria-label="Sections"><a href="#films">Films</a><a href="#approach">Approach</a><a href="#vertical">Reels</a><a href="#editing">Editing system</a><a href="#animation">3D</a><a href="#about">About</a></nav>
  <a class="btn" href="https://t.me/ilay1350">Telegram</a>
 </header>
 
 <main id="top">
 <section class="hero">
- <div class="wide" data-film="almost-time"></div>
  <div class="pad w">
-  <h1 class="big">Ilay</h1>
   <div class="heroinfo">
-   <p class="lede">AI filmmaker. I write and direct short films, generate every shot, and cut, score and grade them myself.</p>
-   <div>
+   <img class="ava" src="media/ilia.jpg" alt="Ilia Shiriaev" width="132" height="132">
+   <div><h1 class="big">Ilia Shiriaev</h1><p class="lede">AI filmmaker. I write and direct short films, generate every shot, and cut, score and grade them myself.</p></div>
+   <div class="side">
     <p class="meta" style="margin:0">Moscow · UX/UI designer by trade · making AI films since autumn 2026</p>
     <div class="cta"><a class="btn solid" href="https://t.me/ilay1350">Discuss a project on Telegram</a><a href="mailto:ilay1350@gmail.com">ilay1350@gmail.com</a></div>
     <div class="links"><a href="https://x.com/Ilaycut">X @Ilaycut</a><a href="https://www.youtube.com/@ilay-exe">YouTube @ilay-exe</a><a href="https://www.instagram.com/ilay.exe/">Instagram @ilay.exe</a></div>
    </div>
   </div>
  </div>
+ <div class="wide" data-film="almost-time"></div>
 </section>
 
 <section id="films"></section>
@@ -236,7 +242,7 @@ footer h2{font-size:clamp(64px,10vw,150px)}
  <div class="w">
   <h2 class="big">Have a project?</h2>
   <div class="cta" style="margin-top:28px"><a class="btn solid" href="https://t.me/ilay1350">Telegram @ilay1350</a><a href="mailto:ilay1350@gmail.com">ilay1350@gmail.com</a></div>
-  <div class="links" style="margin-top:48px"><span>Ilay · AI filmmaker · Moscow</span><a href="https://x.com/Ilaycut">X</a><a href="https://www.youtube.com/@ilay-exe">YouTube</a><a href="https://www.instagram.com/ilay.exe/">Instagram</a></div>
+  <div class="links" style="margin-top:48px"><span>Ilia Shiriaev · AI filmmaker · Moscow</span><a href="https://x.com/Ilaycut">X</a><a href="https://www.youtube.com/@ilay-exe">YouTube</a><a href="https://www.instagram.com/ilay.exe/">Instagram</a></div>
  </div>
 </footer>
 
