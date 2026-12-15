@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ilay — AI films</title>
+<meta name="claude:search" content="A portfolio of short AI films, 3D animation and Reels editing, shown like a cinema: horizontal films play full width, vertical work sits in smaller grids. Each work comes with its story: why it was made, what was done, the tools and the numbers. Also a case study of an editing pipeline built on transcribed archive footage, services and contacts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c0c0b;--ink:#e9e6df;--mute:#8f8c85;--rule:#262622;--panel:#151513;--acc:#e8c36a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--mute)}
+a:focus-visible,video:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+p{margin:0 0 .8em;max-width:62ch;text-wrap:pretty}
+.pad{padding-inline:4vw}
+.w{max-width:1440px;margin-inline:auto}
+.big{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:800;text-transform:uppercase;line-height:.85;margin:0}
+.meta{font-size:14px;color:var(--mute)}
+video{display:block;width:100%;height:auto;background:#000;cursor:pointer}
+
+.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:14px 4vw;background:var(--bg);border-bottom:1px solid var(--rule)}
+.bar>a:first-child{font:800 26px/1 "Big Shoulders Display",sans-serif;text-decoration:none}
+.bar nav{display:flex;gap:24px;overflow-x:auto;font-size:15px}
+.bar nav a{color:var(--mute);text-decoration:none;flex:none}.bar nav a:hover{color:var(--ink)}
+.btn{display:inline-block;flex:none;padding:10px 18px;border:1px solid var(--ink);border-radius:2px;text-decoration:none;font-weight:500;transition:background .2s,color .2s}
+.btn:hover,.btn.solid{background:var(--ink);color:var(--bg)}.btn.solid:hover{background:transparent;color:var(--ink)}
+@media(max-width:760px){.bar nav{display:none}}
+
+.wide{position:relative}
+.wide video{max-height:88vh;object-fit:cover}
+.wide.q video{aspect-ratio:4/3;max-height:none;width:min(100%,calc(88vh*4/3));margin-inline:auto}
+.hint{position:absolute;right:14px;bottom:12px;font-size:13px;color:#fff;background:rgba(0,0,0,.55);padding:4px 10px;border-radius:2px;pointer-events:none;transition:opacity .2s}
+.wide.on .hint{opacity:0}
+.hero h1{font-size:clamp(96px,17vw,260px);margin:-.43em 0 0 -.02em;position:relative;pointer-events:none}
+.heroinfo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:28px;align-items:start}
+.heroinfo .lede{font-size:clamp(20px,2vw,24px);line-height:1.4;margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:22px}
+.links{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:18px;font-size:15px;color:var(--mute)}
+
+.film{margin-top:clamp(90px,10vw,150px)}
+.cap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,64px);margin-top:26px}
+.cap h2{font-size:clamp(60px,8.5vw,128px)}
+.cap .log{font-size:19px;line-height:1.45;margin-bottom:16px}
+dl{margin:0;display:grid;grid-template-columns:7em minmax(0,1fr);gap:8px 16px;font-size:15px}
+dt{color:var(--mute)}dd{margin:0}
+.num{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:22px}
+.num b{display:block;font:800 clamp(40px,4vw,56px)/1 "Big Shoulders Display",sans-serif;color:var(--acc)}
+.num span{font-size:13px;color:var(--mute)}
+.more{margin-top:16px;font-size:15px}
+@media(max-width:800px){.cap,.heroinfo{grid-template-columns:minmax(0,1fr)}}
+
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 40px;margin-top:clamp(110px,12vw,180px);padding-top:28px;border-top:1px solid var(--rule)}
+.sh h2{font-size:clamp(48px,6vw,92px)}
+.sh p{color:var(--mute);margin:0;max-width:44ch}
+
+.vgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:30px}
+.vgrid video{aspect-ratio:9/16;object-fit:cover;border-radius:2px}
+.vgrid h4{font-size:15px;font-weight:600;margin:10px 0 2px;line-height:1.3}
+.vgrid p{font-size:14px;color:var(--mute);margin:0}
+.vgrid .two{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
+.vgrid .two .txt{grid-column:1/-1}
+@media(max-width:1000px){.vgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.vgrid .two{grid-column:1/-1}}
+
+.case{background:var(--panel);margin-top:clamp(110px,12vw,180px);padding-block:clamp(48px,6vw,96px)}
+.case .sh{margin-top:0;border:0;padding-top:0}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);margin-top:26px}
+.intro .lede{font-size:clamp(19px,1.8vw,22px);line-height:1.45}
+ol.steps{list-style:none;margin:40px 0 0;padding:0}
+.steps li{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr);gap:8px 36px;padding:20px 0;border-top:1px solid var(--rule)}
+.steps li b{display:block;font:800 clamp(38px,4vw,54px)/1 "Big Shoulders Display",sans-serif;color:var(--acc)}
+.steps li small{font-size:14px;color:var(--mute)}
+.steps h4{margin:0 0 6px;font-size:17px;font-weight:600}
+.steps p{margin:0}
+.tagbar{display:flex;height:12px;margin:12px 0 8px;border-radius:2px;overflow:hidden}
+.tagbar i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mute)}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:-1px}
+.result{margin-top:30px;padding-top:22px;border-top:2px solid var(--ink);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.result p:first-child{font-size:clamp(20px,2vw,26px);line-height:1.35}
+@media(max-width:800px){.intro,.result{grid-template-columns:minmax(0,1fr)}.steps li{grid-template-columns:minmax(0,1fr)}}
+
+.serv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);margin-top:40px}
+.serv div{border-top:2px solid var(--ink);padding-top:14px}
+.serv h4,.flow h4{margin:0 0 6px;font-size:17px;font-weight:600}
+.serv p,.flow p{font-size:15px;margin:0;color:#c9c6bf}
+.flow{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:f}
+.flow li{counter-increment:f}
+.flow li::before{content:counter(f);display:block;font:800 44px/1 "Big Shoulders Display",sans-serif;color:var(--acc);margin-bottom:8px}
+@media(max-width:900px){.serv{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.appr{list-style:none;margin:36px 0 0;padding:0}
+.appr li{display:grid;grid-template-columns:minmax(0,5em) minmax(0,1fr) minmax(0,1.25fr);gap:12px clamp(24px,4vw,64px);padding:34px 0;border-top:1px solid var(--rule)}
+.appr .no{font:800 clamp(44px,4.4vw,64px)/.85 "Big Shoulders Display",sans-serif;color:var(--acc)}
+.appr h3{font:800 clamp(34px,3.6vw,52px)/.92 "Big Shoulders Display",sans-serif;text-transform:uppercase;margin:0}
+.appr p{margin:0 0 12px}
+.appr .ex{font-size:15px;color:var(--mute);border-left:2px solid var(--acc);padding-left:14px;margin:0}
+.appr .ex b{color:var(--ink);font-weight:500}
+@media(max-width:900px){.appr li{grid-template-columns:minmax(0,1fr)}}
+footer{margin-top:clamp(110px,12vw,180px);padding-block:clamp(48px,6vw,90px);border-top:1px solid var(--rule)}
+footer h2{font-size:clamp(64px,10vw,150px)}
+</style>
+</head>
+<body>
+
+<header class="bar">
+ <a href="#top">ILAY</a>
+ <nav aria-label="Sections"><a href="#films">Films</a><a href="#approach">Approach</a><a href="#vertical">Reels</a><a href="#editing">Editing system</a><a href="#animation">3D</a><a href="#about">About</a></nav>
+ <a class="btn" href="https://t.me/ilay1350">Telegram</a>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wide" data-film="almost-time"></div>
+ <div class="pad w">
+  <h1 class="big">Ilay</h1>
+  <div class="heroinfo">
+   <p class="lede">AI filmmaker. I write and direct short films, generate every shot, and cut, score and grade them myself.</p>
+   <div>
+    <p class="meta" style="margin:0">Moscow · UX/UI designer by trade · making AI films since autumn 2026</p>
+    <div class="cta"><a class="btn solid" href="https://t.me/ilay1350">Discuss a project on Telegram</a><a href="mailto:ilay1350@gmail.com">ilay1350@gmail.com</a></div>
+    <div class="links"><a href="https://x.com/Ilaycut">X @Ilaycut</a><a href="https://www.youtube.com/@ilay-exe">YouTube @ilay-exe</a><a href="https://www.instagram.com/ilay.exe/">Instagram @ilay.exe</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="films"></section>
+
+<section class="pad w" id="approach">
+ <div class="sh"><h2 class="big">How I work</h2><p>A good AI film is mostly decisions made before anything is generated. The budget goes on the screen, not on retries.</p></div>
+ <ol class="appr">
+  <li><span class="no">01</span><h3>Dig into the idea</h3><div>
+   <p>Before the first prompt I stay with the idea until I know what the scene is really about and how it should feel. I collect references from real films, write the beats, and go through the script for the usual AI habits: no greeting, no explaining, the emotion carried by action. For acting I take clips from live-action films and transfer their timing onto my characters.</p>
+   <p class="ex"><b>Words Like Nails:</b> the husband’s shout is timed from a real film performance, beat for beat. <b>Hamster Power</b> started from a university paper on how much power a hamster makes.</p></div></li>
+  <li><span class="no">02</span><h3>Spend credits on the screen, not on retries</h3><div>
+   <p>Paid generations are the expensive part, so the cheap decisions come first. Camera moves and rooms are blocked in Blender, prompts are tested on free image models, and every shot is generated one at a time and checked before the next one. Shots stay under 8 seconds and start from an approved frame: long takes in one generation fall apart. When a take has a flaw, I fix it in the edit with a cut, a mask or an upscale. A regeneration usually comes out worse.</p>
+   <p class="ex"><b>Game Night:</b> two regenerations were worse than the first take, so the first one stayed and a missing sleeve was painted back with a mask.</p></div></li>
+  <li><span class="no">03</span><h3>Assets first, then scenes</h3><div>
+   <p>Every character gets a sheet before any scene is shot: face, outfit, proportions, built from real photos when it is a real person. Every location gets a map of its rooms and angles, attached to each generation so the room does not drift. Then I check continuity the way a script supervisor would: light direction and colour measured in numbers and matched shot to shot, clothes kept free of fine patterns that flicker, every still checked for the 8-pixel grid some image models leave behind.</p>
+   <p class="ex"><b>Arrest for a Glitch:</b> my face comes from a sheet built on my real photos, and the voice is cloned from my own recording.</p></div></li>
+  <li><span class="no">04</span><h3>The edit makes it a film</h3><div>
+   <p>I cut on the music grid, build the sound by hand and grade every scene to one look. Then I watch it again and again and recut. Technical problems get solved in post: frame rate conversion, Speed Warp, Topaz only on the shots that need it, loudness to the platform standard.</p>
+   <p class="ex"><b>Almost Time:</b> 30 versions of the cut. The ticking is a single click cut out of a generated clip and doubled 0.134 s apart.</p></div></li>
+  <li><span class="no">05</span><h3>Agents do the routine</h3><div>
+   <p>Whatever repeats gets scripted: transcription, pause cutting, timeline assembly in DaVinci Resolve through its API, frame checks. That leaves my time for the decisions only a director can make.</p>
+   <p class="ex"><b>The editing system below:</b> a new Reel for a surgeon’s blog now starts from one line.</p></div></li>
+ </ol>
+</section>
+
+<section class="pad w" id="vertical">
+ <div class="sh"><h2 class="big">Reels and tests</h2><p>Vertical work: a Reel, a one-take dream with its Blender blockout, a character test.</p></div>
+ <div class="vgrid" id="vlist"></div>
+</section>
+
+<section class="case" id="editing">
+ <div class="pad w">
+  <div class="sh"><h2 class="big">An editing system for a surgeon’s blog</h2></div>
+  <div class="intro">
+   <p class="lede">My wife is a plastic surgeon in Moscow. Her Reels now get cut from a single prompt, because the slow part was done first: research, the whole archive transcribed and tagged, and the rules written down.</p>
+   <p>Most Reels editing starts from scratch every time: watch the footage, find the good take, cut the pauses. I wanted the opposite: every thought she has ever said on camera is already a searchable line with a timecode, every topic is ranked, and the cut follows rules that we argued out once. Then “make #148” is enough to get a timeline in DaVinci Resolve with speech trimmed, layers placed and markers set. I direct and review; AI agents do the assembly.</p>
+  </div>
+  <ol class="steps" id="steps"></ol>
+  <div class="result">
+   <p>The prep took a few weeks. Now a new Reel starts from one line: the clip number and what it should feel like.</p>
+   <p class="meta">Below are five of her Reels from this system. They are in Russian; the descriptions say what each one is about. Patient photos are shown with their consent.</p>
+  </div>
+  <div class="vgrid" id="reels"></div>
+ </div>
+</section>
+
+<section class="pad w" id="animation">
+ <div class="sh"><h2 class="big">3D animation</h2><p>Blender 5.2, Cycles. Science shorts and a series pilot, voiced with Kokoro.</p></div>
+ <div class="vgrid" id="anim"></div>
+</section>
+
+<section class="pad w" id="about">
+ <div class="sh"><h2 class="big">About and services</h2></div>
+ <div class="intro">
+  <p class="lede">I make short AI films end to end, and build the systems that make the next one faster.</p>
+  <div>
+   <p>I write the script, design the look and characters, generate every shot, then do the sound, the edit and the grade myself. Since autumn 2026 that is five short films, four 3D shorts and a working editing system for a surgeon’s blog; one Reel reached 72k views on Facebook.</p>
+   <p>I come from UX/UI design, so I plan a film the way I plan an interface: structure first, then detail, and every step checked against the goal before it moves on.</p>
+  </div>
+ </div>
+ <div class="serv">
+  <div><h4>An AI film or ad, start to finish</h4><p>Concept, script, characters that stay the same from shot to shot, every shot, sound design, edit and grade. 16:9 or vertical, up to 4K.</p></div>
+  <div><h4>A character for a brand</h4><p>A character sheet that holds the face and outfit across scenes, a voice, and a series of short videos with it.</p></div>
+  <div><h4>An editing system for a content team</h4><p>The archive transcribed and tagged, topics ranked, editing rules written, and new Reels assembled from one prompt.</p></div>
+ </div>
+ <ol class="flow">
+  <li><h4>Brief</h4><p>Goal, length, formats and references.</p></li>
+  <li><h4>Board</h4><p>Script, look and key frames, approved before anything is animated.</p></li>
+  <li><h4>Shots</h4><p>Generated and checked one by one; previs in Blender when the camera matters.</p></li>
+  <li><h4>Cut</h4><p>Edit, sound and grade, delivered in every format you need.</p></li>
+ </ol>
+</section>
+</main>
+
+<footer class="pad" id="contact">
+ <div class="w">
+  <h2 class="big">Have a project?</h2>
+  <div class="cta" style="margin-top:28px"><a class="btn solid" href="https://t.me/ilay1350">Telegram @ilay1350</a><a href="mailto:ilay1350@gmail.com">ilay1350@gmail.com</a></div>
+  <div class="links" style="margin-top:48px"><span>Ilay · AI filmmaker · Moscow</span><a href="https://x.com/Ilaycut">X</a><a href="https://www.youtube.com/@ilay-exe">YouTube</a><a href="https://www.instagram.com/ilay.exe/">Instagram</a></div>
+ </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const vid=(f,pos,label)=>`<video src="media/${f}.mp4" poster="media/${pos||f}.jpg" muted loop playsinline preload="none" aria-label="${esc(label)}, plays muted; click for sound"></video>`;
+
+const films=[
+ {f:'almost-time',pos:'almost-time-2',t:'Almost Time',spec:'90 s · 16:9 · Dec 2026 · Higgsfield RUN:TIME hackathon, results Dec 16',
+  log:'An old man finds a box in his mailbox. Inside: a green kitchen timer and a paper tag that says it’s almost time.',
+  why:'Made solo for the Higgsfield RUN:TIME hackathon. The brief: something green on screen.',
+  did:'Everything: script, character, props and rooms, every shot, sound, edit and grade. 30 versions of the cut.',
+  how:'No music. The ticking is built from a single click cut out of a generated clip, doubled 0.134 s apart. Happy Wan repeated every fourth frame, so the film went through Topaz at 18 fps and back to 24 with Speed Warp, one scene at a time.',
+  tools:'Happy Wan · Seedance 2.5 · Seedream 5.5 · Nano Banana · Soul · Seed Audio 1.5 · Mirelo · Topaz · DaVinci Resolve',
+  link:['Post on X','https://x.com/Ilaycut/status/2131603926697058732']},
+ {f:'stay',t:'Stay',spec:'73 s · 16:9 · Dec 2026',
+  log:'A needle stitches a city split in two. A lime-green thread runs from the embankment to an apartment where someone is packing.',
+  why:'The second film I made during the Higgsfield RUN:TIME hackathon.',
+  did:'Script and direction. Every camera move blocked first in a Blender previs (nine camera passes), references in Seedream, then generated shot by shot.',
+  how:'The whole film hangs on one match cut: a kiss turns into a wedding photo held by someone else.',
+  tools:'Seedream 5.5 · Happy Wan · Happy Wan Prime · Seedance 2.5 · Topaz · DaVinci Resolve'},
+ {f:'words-like-nails',q:true,t:'Words Like Nails',spec:'61 s · 4:3 · 4K · Nov–Dec 2026',
+  log:'A 3D animated parable. A husband shouts, and his words fly out as nails.',
+  why:'My own short, made to see whether AI animation can carry a real emotional scene.',
+  did:'Story, look, every shot and the edit. The acting was transferred from live film clips onto the characters.',
+  how:'The first attempt, a 30-second scene in one generation, fell apart. I rebuilt it as short shots under 8 seconds, each from its own start frame, and cut them on the beat.',
+  tools:'Seedance 2.5 · Genjutsu · Nano Banana Pro · GPT Image · Elements · DaVinci Resolve',
+  num:[['72k','views on Facebook'],['1,586','likes'],['92.5%','of Instagram engagement from non-followers']],
+  link:['Reel on Instagram','https://www.instagram.com/reel/DgmsKdBBQNq/']},
+ {f:'arrest-for-a-glitch',t:'Arrest for a Glitch',spec:'33 s · 16:9 · Dec 2026',
+  log:'A video game parody starring me. I drop a bag of money, pick it up, and there is more money in it. Again. Nobody saw that.',
+  why:'My own experiment: can I put myself into a game world and keep my face and my voice?',
+  did:'Character sheet from my real photos, voice timbre from my own recording, lines in English. The game HUD (money counter, wanted stars, minimap) built in After Effects with a script.',
+  how:'The minimap and the interface font were rebuilt from scratch to match the game look.',
+  tools:'Seedance 2.5 Reference and Flash · MAGI · Seed Audio 1.5 · After Effects · Topaz 4K · DaVinci Resolve'}
+];
+const story=x=>`<div class="pad w"><div class="cap">
+ <div><p class="meta">${esc(x.spec)}</p><h2 class="big">${esc(x.t)}</h2>${x.num?`<div class="num">${x.num.map(n=>`<div><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join('')}</div>`:''}</div>
+ <div><p class="log">${esc(x.log)}</p>
+ <dl><dt>Why</dt><dd>${esc(x.why)}</dd><dt>What I did</dt><dd>${esc(x.did)}</dd><dt>Craft</dt><dd>${esc(x.how)}</dd><dt>Tools</dt><dd>${esc(x.tools)}</dd></dl>
+ ${x.link?`<p class="more"><a href="${esc(x.link[1])}">${esc(x.link[0])}</a></p>`:''}</div>
+</div></div>`;
+const frame=x=>`${vid(x.f,x.pos,x.t)}<span class="hint">Click for sound</span>`;
+
+document.querySelector('[data-film="almost-time"]').innerHTML=frame(films[0]);
+document.getElementById('films').innerHTML=`<div class="film" style="margin-top:clamp(56px,6vw,90px)">${story(films[0])}</div>`+
+ films.slice(1).map(x=>`<article class="film"><div class="wide${x.q?' q':''}">${frame(x)}</div>${story(x)}</article>`).join('');
+
+const vert=[
+ ['gta-guests','Game Night','30 s · Reel · Nov 2026','I invited friends over to play a game. The game’s characters showed up instead. 2,439 views in two days, 95% of them not followers.'],
+ ['that-dream-again','That Dream Again','36 s · 4K · Nov 2026','A first-person dream in one take, down a ruined stairwell. A grey Blender blockout set the camera path, and Seedance followed it.','dream-blender-vs-seedance','The Blender blockout next to the film'],
+ ['vika','Vika','10 s · character test','A painted 3D girl for a future cartoon: blue and red pencil strokes over the render, stepped animation under a smooth camera.']
+];
+document.getElementById('vlist').innerHTML=vert.map(v=>v[4]
+ ?`<div class="two"><div>${vid(v[0],0,v[1])}</div><div>${vid(v[4],0,v[5])}</div><div class="txt"><h4>${esc(v[1])}</h4><p>${esc(v[2])}</p><p style="margin-top:6px">${esc(v[3])} Right: ${esc(v[5].toLowerCase())}.</p></div></div>`
+ :`<div>${vid(v[0],0,v[1])}<h4>${esc(v[1])}</h4><p>${esc(v[2])}</p><p style="margin-top:6px">${esc(v[3])}</p></div>`).join('');
+
+const tags=[['Ready',71,'#e8c36a'],['Needs trim',39,'#a88d4f'],['Duplicate',117,'#4a4b47'],['Fragment',46,'#353633'],['Voice only',8,'#6b6a64'],['Junk',32,'#262725']];
+const tot=tags.reduce((a,t)=>a+t[1],0);
+const steps=[
+ ['7,815','Reels of 54 surgeons','Research','We collected and transcribed the Reels of 54 plastic surgeons and compared what took off with what didn’t. The pattern that wins: a patient’s question, a straight answer, a real case, one strong line. No greeting, no summary. Posting often matters more than anything else.'],
+ ['226 GB','12,542 files','Archive','Her whole cloud archive downloaded and catalogued: years of photos, raw clips and old posts, each file listed with its date and place.'],
+ ['313','talking videos · 6.5 h · 37 shoot days','Transcription','Every clip where she speaks to camera went through Whisper locally, with a timestamp on every word. Pauses, stumbles and restarts became data, so cuts land exactly between words.'],
+ ['110','distinct finished thoughts','Tagging','Each clip tagged locally: what it is about, the best opening line, and whether it is usable.',true],
+ ['199','topics along the patient journey','Topics and rules','Topics ranked from “first doubts” to “after surgery”, 36 of them marked to shoot first. A profile of her: who she is, her people and places, her goals, and a list of what must never appear. A written editing rulebook, plus my own rules on top.'],
+ ['19','scripts','Tools','Pause cutting by word timing, voice cleanup in three strengths, background masks, music fitted under the voice, a sound library, and assembly of the timeline in DaVinci Resolve through its API, with frame checks.']
+];
+document.getElementById('steps').innerHTML=steps.map(s=>`<li><div><b>${esc(s[0])}</b><small>${esc(s[1])}</small></div><div><h4>${esc(s[2])}</h4><p>${esc(s[3])}</p>${s[4]?`<div class="tagbar" role="img" aria-label="313 clips by tag">${tags.map(t=>`<i style="width:${(t[1]/tot*100).toFixed(2)}%;background:${t[2]}"></i>`).join('')}</div><div class="legend">${tags.map(t=>`<span><i style="background:${t[2]}"></i>${esc(t[0])} ${t[1]}</span>`).join('')}</div>`:''}</div></li>`).join('');
+
+const reels=[
+ ['too-old','“Am I too old?”','The ages 55, 60, 65 rise on the wall behind her: there is no upper limit. 40 s, 18 versions.'],
+ ['tomatoes','“They’ll throw tomatoes”','Will the breasts sag after surgery? Speech cut from 46 to 33 seconds. 34 s.'],
+ ['three-patients','Three patients','The tummy after childbirth and weight loss, three real cases, each story matched to the right patient. 57 s, draft.'],
+ ['see-worse','“Will I see worse?”','The myth that eyelid surgery damages eyesight. 39 s, draft.'],
+ ['intro','Intro for the pinned post','Who she is in three facts. The voice-over is a clone of her own voice. 42 s, draft.']
+];
+document.getElementById('reels').innerHTML=reels.map(r=>`<div>${vid(r[0],0,r[1])}<h4>${esc(r[1])}</h4><p>${esc(r[2])}</p></div>`).join('');
+
+const anim=[
+ ['whale-fall','Whale Fall','7 s','One camera flight from a crab to a whale skeleton on the sea floor. Twelve fish, each on its own path.'],
+ ['hamster-power','Hamster Power','32 s','How many hamsters would it take to power a gaming PC? Pilot of a series of absurd guides.'],
+ ['pik-01','Pik: The Living Night-Light','18 s','Pik the octopus mistakes an anglerfish’s lure for a night-light.'],
+ ['pik-02','Pik: Wrong Eyes','18 s','Pik waves at a barreleye fish’s “eyes”. They are its nostrils.']
+];
+document.getElementById('anim').innerHTML=anim.map(a=>`<div>${vid(a[0],0,a[1])}<h4>${esc(a[1])}</h4><p>${esc(a[2])}</p><p style="margin-top:6px">${esc(a[3])}</p></div>`).join('');
+
+const all=[...document.querySelectorAll('video')];
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>{for(const e of es){const v=e.target;if(!v.muted)continue;
+ if(e.isIntersecting&&!still){v.preload='auto';v.play().catch(()=>{})}else v.pause()}},{threshold:.35});
+all.forEach(v=>io.observe(v));
+for(const v of all)v.addEventListener('click',()=>{
+ if(!v.muted)return;
+ for(const o of all)if(o!==v&&!o.muted){o.muted=true;o.controls=false;o.closest('.wide')?.classList.remove('on')}
+ v.muted=false;v.loop=false;v.controls=true;v.currentTime=0;v.play().catch(()=>{});v.closest('.wide')?.classList.add('on');
+});
+document.addEventListener('play',e=>{if(e.target.muted)return;for(const o of all)if(o!==e.target&&!o.muted)o.pause()},true);
+}
+</script>
+</body>
+</html>
