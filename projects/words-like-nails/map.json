@@ -1,124 +1,219 @@
 {
-  "slug": "words-like-nails",
-  "stats": [
-    ["22", "cuts in 60.6 seconds, most of them on a beat of the song"],
-    ["52+", "video takes generated (52 catalogued by 3 Dec, more after)"],
-    ["16", "versions of the edit in DaVinci Resolve"],
-    ["10", "versions of Helen's character sheet (clean, with nails, with plasters)"],
-    ["9", "days from the first test take to release (28 Nov to 6 Dec)"]
+ "slug": "words-like-nails",
+ "stats": [
+  [
+   "22",
+   "cuts in 60.6 seconds, most of them on a beat of the song"
   ],
-  "groups": [
-    {
-      "title": "Characters",
-      "note": "Each hero got a sheet: a large portrait plus front and back figures with the face left blank, so the model takes the face only from the portrait.",
-      "items": [
-        {"img": "helen-sheet.jpg", "label": "Helen, main sheet", "note": "Version 5, accepted 2 Dec: ears redrawn so the small hoop earrings show."},
-        {"img": "bob-sheet.jpg", "label": "Bob, main sheet", "note": "Version 4. Version 5 came out with sticking-out ears and was dropped."},
-        {"img": "helen-states.jpg", "label": "Helen in two later states", "note": "With nails after the shout, then with holes and three plasters. The plaster sheet worked on the 10th try, after the plasters were pasted onto the sheet by hand as a hint."},
-        {"img": "helen-sadness-sheet.jpg", "label": "Sadness sheet", "note": "Only the six states the script needs, from frozen by the blow to calming down."}
-      ]
-    },
-    {
-      "title": "Location",
-      "note": "One apartment with a fixed layout: every new frame was checked against the same room sheets.",
-      "items": [
-        {"img": "kitchen-sheet.jpg", "label": "Kitchen, four views", "note": "Stone wall, white disc lamp, sink under the window. It fixed the layout; later takes took the room from accepted shots, because the sheet was brighter than the film."},
-        {"img": "living-room-sheet.jpg", "label": "Living room, four views", "note": "Relit to the light of the first shot. The torchere behind Helen is the lamp she knocks in the fight."},
-        {"img": "wardrobe.jpg", "label": "The wardrobe", "note": "Seen from inside the wardrobe: a flat layout sketch first, then the start frame of the shot."},
-        {"img": "kitchen-plate.jpg", "label": "Empty kitchen in film light", "note": "The kitchen still whose brightness and color matched the film; used as the room reference for the walk-in take."}
-      ]
-    },
-    {
-      "title": "Props",
-      "note": "The nails kept one look, fixed by the accepted fight take: steel, flat head, always flying point first.",
-      "items": [
-        {"img": "nails.jpg", "label": "Nails in and out", "note": "About thirty stay in the blouse from the shout to the kitchen, then Bob lays them on the counter one by one."}
-      ]
-    },
-    {
-      "title": "Acting reference",
-      "note": "Film clips were studied frame by frame for timing and expression; no film frame was used as an image input for the final shots.",
-      "items": [
-        {"img": "acting-scream.jpg", "label": "Bob's shout", "note": "Reference clip from Revolutionary Road (2008). Right: a Genjutsu test that moved the actor's performance onto Bob. Test only; the final fight was re-made in Seedance 2.5."},
-        {"img": "acting-crying.jpg", "label": "Helen in the wardrobe", "note": "Reference clip from Annihilation (2018), broken down into waves of crying by the second. Right: the final take, prompted from that breakdown."}
-      ]
-    },
-    {
-      "title": "Key frames",
-      "note": "Every take started from its own approved still, cleaned of the 8 px grid that image models leave behind.",
-      "items": [
-        {"img": "keyframe-doorway.jpg", "label": "Shot 1.1, Bob in the doorway", "note": "Start frame of the fight. Its light became the reference for the whole film."},
-        {"img": "keyframe-enough.jpg", "label": "Shot 2.2, Enough!", "note": "The second line and the stream of nails."},
-        {"img": "keyframe-tears.jpg", "label": "Shot 3.4, tears", "note": "Tears stand in her eyes but do not fall."}
-      ]
-    },
-    {
-      "title": "Process",
-      "note": "From one long take that failed to short shots cut on the music.",
-      "items": [
-        {"img": "moodboard.jpg", "label": "Mood board, 29 Nov", "note": "First look of the scenes. Both characters were later redrawn."},
-        {"img": "previz.jpg", "label": "Grey previz in Blender", "note": "The whole film blocked under the track, 57.6 s, with simple figures."},
-        {"img": "long-take-rejected.jpg", "label": "Rejected: the 30-second take", "note": "One Seedance 2.5 generation for the whole story, 28 Nov: wrong 16:9 frame, 12 shots crammed into 30 s, no plasters and no embrace."},
-        {"img": "final-shots.jpg", "label": "The rebuild: short shots", "note": "Takes of 5 to 13 s with one or two actions each, every one from its own start frame, joined in DaVinci."},
-        {"img": "light-matching.jpg", "label": "Light matched by numbers", "note": "A kitchen frame before and after correction, next to reference frame 1.1."},
-        {"img": "kitchen-two-angles.jpg", "label": "Two angles of one kitchen take", "note": "Angle 2 was generated with angle 1 as a video reference, so the action matches second for second."},
-        {"img": "reshoot-720.jpg", "label": "Re-shot from the accepted draft", "note": "The cheap 480p draft given back as a video reference: same acting and timing, sharper picture."}
-      ]
-    }
+  [
+   "52+",
+   "video takes generated (52 catalogued by 3 Dec, more after)"
   ],
-  "process": [
-    {
-      "title": "Idea",
-      "text": "A parable without dialogue beyond two shouted lines: a husband yells, the words leave his mouth as steel nails, and later he pulls them out of his wife one by one and covers the holes with plasters. Format 4:3, stylized 3D, cut to The Fray's How to Save a Life.",
-      "img": "keyframe-enough.jpg"
-    },
-    {
-      "title": "The take that failed",
-      "text": "On 28 Nov the whole story went into one 30-second Seedance 2.5 generation. It came back in 16:9, with twelve shots squeezed into 30 seconds, the nails on screen for about 0.2 s and no plasters or embrace. The film was rebuilt from short takes of 5 to 13 seconds, each with one or two actions and its own start frame.",
-      "img": "long-take-rejected.jpg"
-    },
-    {
-      "title": "Previz and timing",
-      "text": "The whole film was blocked in Blender with simple grey figures and timed to the track. In the previz the cut into the wardrobe falls on the words 'step one', Bob reaches the doorway at 24.1 s, the plasters start on 'you begin' and the strongest embrace lands on the chorus. Later the beat grid was measured from the drum hits themselves and every cut was moved onto it, 3 frames later than the first grid.",
-      "img": "previz.jpg"
-    },
-    {
-      "title": "Characters and acting",
-      "text": "Character sheets and Elements were built from already approved frames, with blank faces on the full figures and separate sheets for each state: clean, with nails, with plasters. Acting came from film clips broken down frame by frame: Bob's shout timing from DiCaprio, Helen's crying in waves from Portman. Genjutsu moved the actor's performance onto Bob in tests; the final shots were prompted from the breakdown.",
-      "img": "acting-crying.jpg"
-    },
-    {
-      "title": "Light",
-      "text": "One light for the whole film: soft side light from practical lamps against blue dusk that adds no fill, taken from frame 1.1. Each new frame was measured (brightness, shadows, red to blue ratio) against the fight and wardrobe shots; the first kitchen measured 96 brightness with shadows at 30 against 44 to 47 and 2 in the wardrobe, so it was regenerated darker.",
-      "img": "light-matching.jpg"
-    },
-    {
-      "title": "Shooting the kitchen",
-      "text": "Seedance kept moving the camera on its own, so the kitchen was shot with a locked camera at full height, and framing changed in DaVinci. A second angle of the same action was made by giving the accepted take as a video reference, and accepted 480p drafts were re-shot at 720p the same way.",
-      "img": "kitchen-two-angles.jpg"
-    }
+  [
+   "16",
+   "versions of the edit in DaVinci Resolve"
   ],
-  "edit": "Cut in DaVinci Resolve at 24 fps over 16 timeline versions; the final runs 1455 frames, 60.6 s. The shouted lines and the crying are the generations' own audio; water, footsteps, cloth, the nails on the counter and the plasters were added from the Epidemic Sound library inside Higgsfield and placed frame by frame. The master was upscaled with Topaz to 2880x2160 through Higgsfield for 29 credits, with one patch at 44:04 that removed stray nail marks and a color fix at the cut at 49:18.",
-  "sources": [
-    "Final cut, 1455 frames, 24 fps, 60.6 s, H.264 2880x2160: D:/SMM/Свои проекты/Слова-гвозди/Аниматик/07 — Кухня и объятие/Монтажный лист — монтаж 16, действия на кухне и вода тише (06.12).md",
-    "22 cuts: cut lists in Монтажный лист — монтаж 11, переклички в долю (05.12).md and Монтажный лист — монтаж 12, кухня в долю (05.12).md (same folder), plus the two built-in cuts of take 4a95b676 at 2.17 s and 3.79 s; ffmpeg scene detection on Words Like Nails - X 1600x1200.mp4 confirms 19 of them (the cut hidden behind Bob's back at frame 174 and two jump cuts are not detectable)",
-    "52 takes: D:/SMM/Свои проекты/Слова-гвозди/Сборка в Weavy/Дубли/01 to 52 (Карточка.txt in each), list to 2 Dec in Генерации Seedance/Видео-черновики с Higgsfield/Список.md",
-    "16 edit versions: timeline names 'монтаж 3' to 'монтаж 16' in the montage sheets and Медиа монтажа folders of Аниматик/07 — Кухня и объятие",
-    "10 Helen sheet versions and Bob v4/v5: D:/SMM/Свои проекты/Слова-гвозди/Ассеты/Elements — 02.12/ЧТО_ЗДЕСЬ.md",
-    "Sadness sheet: Ассеты/Эмоции Хелен — 02.12/ЧТО_ЗДЕСЬ.md, Higgsfield 7ddcf3ee",
-    "First take 28 Nov 10:16 (98efcac6) and the 30-second take 8a2b3316: Генерации Seedance/Видео-черновики с Higgsfield/Список.md; failure analysis in memory note slova-gvozdi.md",
-    "Release 6 Dec 2026: memory note slova-gvozdi-probnyj-rils.md and Статистика — пробный рилс (02.12).md",
-    "Previz 57.6 s, 'step one', 24.1 s, 'you begin' 35.93 s, chorus 41.83 s: memory notes slova-gvozdi.md, slova-gvozdi-kuhnya-dva-ugla.md; Раскадровка под The Fray.md",
-    "Beat grid measured from drum hits, frame 581.7, step 11.834 frames, old grid about 3 frames early: memory note slova-gvozdi-setka-doley.md; Монтажный лист — монтаж 11 and 12",
-    "Light reference: Свет — эталон.md, frame 11, Higgsfield feaf8e71; kitchen measurements 96/30 vs 44-47/2: memory note slova-gvozdi-kuhnya-dva-ugla.md; Ключевые кадры/Кухня-вход/Кухня — пересборка, решения Ильи (02.12 вечер).md",
-    "Second angle by video reference: angle 1 30927a9e, angle 2 812a8342, memory note vtoroy-ugol-po-prinyatomu-dublyu.md",
-    "Re-shoot at 720p from accepted draft: Ключевые кадры/Кухня-вход/Пластыри и объятие — пересъёмка 720p (b9265d5f); Bob 5dd1da23 to 4b93d0bb in Список.md",
-    "Acting reference: Референсы/Крик — тайминг по Ди Каприо/ЧТО_ЗДЕСЬ.md; Genjutsu take 66198568; Ключевые кадры/Сцена в шкафу/Разбор игры — клип-образец, паттерн плача.md; final wardrobe take f3bbe79d",
-    "Final fight take 4a95b676 (Seedance 2.5, 720p, 9 s): prompt in Ключевые кадры/Сцена ссоры — 30.11/видео — промпты/ссора, 3 плана — финал, дубль 1 (…).txt",
-    "Sound: Монтажный лист — монтаж 15 and 16 (Epidemic Sound ids 2ff23eaf, 15ebf44b, fd3d4372, a949f9b5, 5901c1e9, a4ba4258 and others)",
-    "Topaz 4K, Higgsfield 4faefa63, 29 credits, patch 44:04, color jump 49:18: Аниматик/07 — Кухня и объятие/Вывод монтажа 13/Topaz/Итог — Topaz 4K на весь ролик (06.12).md",
-    "Mood board 29 Nov: Мудборд/Слова-гвозди — мудборд v2.jpg",
-    "Kitchen and living room sheets: Итоговые карты/03д — Кухня, общая карта.png, 04б — Гостиная, свет первого кадра.png",
-    "Music: The Fray, How to Save a Life, file Перенос в Cinema Studio/01 — Монтаж и сценарий/Музыка/Песня The Fray - How To Save A Life [ backingtrackx.com ].mp3"
+  [
+   "10",
+   "versions of Helen's character sheet (clean, with nails, with plasters)"
   ]
+ ],
+ "groups": [
+  {
+   "title": "Characters",
+   "note": "Each hero got a sheet: a large portrait plus front and back figures with the face left blank, so the model takes the face only from the portrait.",
+   "items": [
+    {
+     "img": "helen-sheet.jpg",
+     "label": "Helen, main sheet",
+     "note": "Version 5, accepted 2 Dec: ears redrawn so the small hoop earrings show."
+    },
+    {
+     "img": "bob-sheet.jpg",
+     "label": "Bob, main sheet",
+     "note": "Version 4. Version 5 came out with sticking-out ears and was dropped."
+    },
+    {
+     "img": "helen-states.jpg",
+     "label": "Helen in two later states",
+     "note": "With nails after the shout, then with holes and three plasters. The plaster sheet worked on the 10th try, after the plasters were pasted onto the sheet by hand as a hint."
+    },
+    {
+     "img": "helen-sadness-sheet.jpg",
+     "label": "Sadness sheet",
+     "note": "Only the six states the script needs, from frozen by the blow to calming down."
+    }
+   ]
+  },
+  {
+   "title": "Location",
+   "note": "One apartment with a fixed layout: every new frame was checked against the same room sheets.",
+   "items": [
+    {
+     "img": "kitchen-sheet.jpg",
+     "label": "Kitchen, four views",
+     "note": "Stone wall, white disc lamp, sink under the window. It fixed the layout; later takes took the room from accepted shots, because the sheet was brighter than the film."
+    },
+    {
+     "img": "living-room-sheet.jpg",
+     "label": "Living room, four views",
+     "note": "Relit to the light of the first shot. The torchere behind Helen is the lamp she knocks in the fight."
+    },
+    {
+     "img": "wardrobe.jpg",
+     "label": "The wardrobe",
+     "note": "Seen from inside the wardrobe: a flat layout sketch first, then the start frame of the shot."
+    },
+    {
+     "img": "kitchen-plate.jpg",
+     "label": "Empty kitchen in film light",
+     "note": "The kitchen still whose brightness and color matched the film; used as the room reference for the walk-in take."
+    }
+   ]
+  },
+  {
+   "title": "Props",
+   "note": "The nails kept one look, fixed by the accepted fight take: steel, flat head, always flying point first.",
+   "items": [
+    {
+     "img": "nails.jpg",
+     "label": "Nails in and out",
+     "note": "About thirty stay in the blouse from the shout to the kitchen, then Bob lays them on the counter one by one."
+    }
+   ]
+  },
+  {
+   "title": "Acting reference",
+   "note": "Film clips were studied frame by frame for timing and expression; no film frame was used as an image input for the final shots.",
+   "items": [
+    {
+     "img": "acting-scream.jpg",
+     "label": "Bob's shout",
+     "note": "Reference clip from Revolutionary Road (2008). Right: a Genjutsu test that moved the actor's performance onto Bob. Test only; the final fight was re-made in Seedance 2.5."
+    },
+    {
+     "img": "acting-crying.jpg",
+     "label": "Helen in the wardrobe",
+     "note": "Reference clip from Annihilation (2018), broken down into waves of crying by the second. Right: the final take, prompted from that breakdown."
+    }
+   ]
+  },
+  {
+   "title": "Key frames",
+   "note": "Every take started from its own approved still, cleaned of the 8 px grid that image models leave behind.",
+   "items": [
+    {
+     "img": "keyframe-doorway.jpg",
+     "label": "Shot 1.1, Bob in the doorway",
+     "note": "Start frame of the fight. Its light became the reference for the whole film."
+    },
+    {
+     "img": "keyframe-enough.jpg",
+     "label": "Shot 2.2, Enough!",
+     "note": "The second line and the stream of nails."
+    },
+    {
+     "img": "keyframe-tears.jpg",
+     "label": "Shot 3.4, tears",
+     "note": "Tears stand in her eyes but do not fall."
+    }
+   ]
+  },
+  {
+   "title": "Process",
+   "note": "From one long take that failed to short shots cut on the music.",
+   "items": [
+    {
+     "img": "moodboard.jpg",
+     "label": "Mood board, 29 Nov",
+     "note": "First look of the scenes. Both characters were later redrawn."
+    },
+    {
+     "img": "previz.jpg",
+     "label": "Grey previz in Blender",
+     "note": "The whole film blocked under the track, 57.6 s, with simple figures."
+    },
+    {
+     "img": "long-take-rejected.jpg",
+     "label": "Rejected: the 30-second take",
+     "note": "One Seedance 2.5 generation for the whole story, 28 Nov: wrong 16:9 frame, 12 shots crammed into 30 s, no plasters and no embrace."
+    },
+    {
+     "img": "final-shots.jpg",
+     "label": "The rebuild: short shots",
+     "note": "Takes of 5 to 13 s with one or two actions each, every one from its own start frame, joined in DaVinci."
+    },
+    {
+     "img": "light-matching.jpg",
+     "label": "Light matched by numbers",
+     "note": "A kitchen frame before and after correction, next to reference frame 1.1."
+    },
+    {
+     "img": "kitchen-two-angles.jpg",
+     "label": "Two angles of one kitchen take",
+     "note": "Angle 2 was generated with angle 1 as a video reference, so the action matches second for second."
+    },
+    {
+     "img": "reshoot-720.jpg",
+     "label": "Re-shot from the accepted draft",
+     "note": "The cheap 480p draft given back as a video reference: same acting and timing, sharper picture."
+    }
+   ]
+  }
+ ],
+ "process": [
+  {
+   "title": "Idea",
+   "text": "A parable without dialogue beyond two shouted lines: a husband yells, the words leave his mouth as steel nails, and later he pulls them out of his wife one by one and covers the holes with plasters. Format 4:3, stylized 3D, cut to The Fray's How to Save a Life.",
+   "img": "keyframe-enough.jpg"
+  },
+  {
+   "title": "The take that failed",
+   "text": "On 28 Nov the whole story went into one 30-second Seedance 2.5 generation. It came back in 16:9, with twelve shots squeezed into 30 seconds, the nails on screen for about 0.2 s and no plasters or embrace. The film was rebuilt from short takes of 5 to 13 seconds, each with one or two actions and its own start frame.",
+   "img": "long-take-rejected.jpg"
+  },
+  {
+   "title": "Previz and timing",
+   "text": "The whole film was blocked in Blender with simple grey figures and timed to the track. In the previz the cut into the wardrobe falls on the words 'step one', Bob reaches the doorway at 24.1 s, the plasters start on 'you begin' and the strongest embrace lands on the chorus. Later the beat grid was measured from the drum hits themselves and every cut was moved onto it, 3 frames later than the first grid.",
+   "img": "previz.jpg"
+  },
+  {
+   "title": "Characters and acting",
+   "text": "Character sheets and Elements were built from already approved frames, with blank faces on the full figures and separate sheets for each state: clean, with nails, with plasters. Acting came from film clips broken down frame by frame: Bob's shout timing from DiCaprio, Helen's crying in waves from Portman. Genjutsu moved the actor's performance onto Bob in tests; the final shots were prompted from the breakdown.",
+   "img": "acting-crying.jpg"
+  },
+  {
+   "title": "Light",
+   "text": "One light for the whole film: soft side light from practical lamps against blue dusk that adds no fill, taken from frame 1.1. Each new frame was measured (brightness, shadows, red to blue ratio) against the fight and wardrobe shots; the first kitchen measured 96 brightness with shadows at 30 against 44 to 47 and 2 in the wardrobe, so it was regenerated darker.",
+   "img": "light-matching.jpg"
+  },
+  {
+   "title": "Shooting the kitchen",
+   "text": "Seedance kept moving the camera on its own, so the kitchen was shot with a locked camera at full height, and framing changed in DaVinci. A second angle of the same action was made by giving the accepted take as a video reference, and accepted 480p drafts were re-shot at 720p the same way.",
+   "img": "kitchen-two-angles.jpg"
+  }
+ ],
+ "edit": "Cut in DaVinci Resolve at 24 fps over 16 timeline versions; the final runs 1455 frames, 60.6 s. The shouted lines and the crying are the generations' own audio; water, footsteps, cloth, the nails on the counter and the plasters were added from the Epidemic Sound library inside Higgsfield and placed frame by frame. The master was upscaled with Topaz to 2880x2160 through Higgsfield for 29 credits, with one patch at 44:04 that removed stray nail marks and a color fix at the cut at 49:18.",
+ "sources": [
+  "Final cut, 1455 frames, 24 fps, 60.6 s, H.264 2880x2160: D:/SMM/Свои проекты/Слова-гвозди/Аниматик/07 — Кухня и объятие/Монтажный лист — монтаж 16, действия на кухне и вода тише (06.12).md",
+  "22 cuts: cut lists in Монтажный лист — монтаж 11, переклички в долю (05.12).md and Монтажный лист — монтаж 12, кухня в долю (05.12).md (same folder), plus the two built-in cuts of take 4a95b676 at 2.17 s and 3.79 s; ffmpeg scene detection on Words Like Nails - X 1600x1200.mp4 confirms 19 of them (the cut hidden behind Bob's back at frame 174 and two jump cuts are not detectable)",
+  "52 takes: D:/SMM/Свои проекты/Слова-гвозди/Сборка в Weavy/Дубли/01 to 52 (Карточка.txt in each), list to 2 Dec in Генерации Seedance/Видео-черновики с Higgsfield/Список.md",
+  "16 edit versions: timeline names 'монтаж 3' to 'монтаж 16' in the montage sheets and Медиа монтажа folders of Аниматик/07 — Кухня и объятие",
+  "10 Helen sheet versions and Bob v4/v5: D:/SMM/Свои проекты/Слова-гвозди/Ассеты/Elements — 02.12/ЧТО_ЗДЕСЬ.md",
+  "Sadness sheet: Ассеты/Эмоции Хелен — 02.12/ЧТО_ЗДЕСЬ.md, Higgsfield 7ddcf3ee",
+  "First take 28 Nov 10:16 (98efcac6) and the 30-second take 8a2b3316: Генерации Seedance/Видео-черновики с Higgsfield/Список.md; failure analysis in memory note slova-gvozdi.md",
+  "Release 6 Dec 2026: memory note slova-gvozdi-probnyj-rils.md and Статистика — пробный рилс (02.12).md",
+  "Previz 57.6 s, 'step one', 24.1 s, 'you begin' 35.93 s, chorus 41.83 s: memory notes slova-gvozdi.md, slova-gvozdi-kuhnya-dva-ugla.md; Раскадровка под The Fray.md",
+  "Beat grid measured from drum hits, frame 581.7, step 11.834 frames, old grid about 3 frames early: memory note slova-gvozdi-setka-doley.md; Монтажный лист — монтаж 11 and 12",
+  "Light reference: Свет — эталон.md, frame 11, Higgsfield feaf8e71; kitchen measurements 96/30 vs 44-47/2: memory note slova-gvozdi-kuhnya-dva-ugla.md; Ключевые кадры/Кухня-вход/Кухня — пересборка, решения Ильи (02.12 вечер).md",
+  "Second angle by video reference: angle 1 30927a9e, angle 2 812a8342, memory note vtoroy-ugol-po-prinyatomu-dublyu.md",
+  "Re-shoot at 720p from accepted draft: Ключевые кадры/Кухня-вход/Пластыри и объятие — пересъёмка 720p (b9265d5f); Bob 5dd1da23 to 4b93d0bb in Список.md",
+  "Acting reference: Референсы/Крик — тайминг по Ди Каприо/ЧТО_ЗДЕСЬ.md; Genjutsu take 66198568; Ключевые кадры/Сцена в шкафу/Разбор игры — клип-образец, паттерн плача.md; final wardrobe take f3bbe79d",
+  "Final fight take 4a95b676 (Seedance 2.5, 720p, 9 s): prompt in Ключевые кадры/Сцена ссоры — 30.11/видео — промпты/ссора, 3 плана — финал, дубль 1 (…).txt",
+  "Sound: Монтажный лист — монтаж 15 and 16 (Epidemic Sound ids 2ff23eaf, 15ebf44b, fd3d4372, a949f9b5, 5901c1e9, a4ba4258 and others)",
+  "Topaz 4K, Higgsfield 4faefa63, 29 credits, patch 44:04, color jump 49:18: Аниматик/07 — Кухня и объятие/Вывод монтажа 13/Topaz/Итог — Topaz 4K на весь ролик (06.12).md",
+  "Mood board 29 Nov: Мудборд/Слова-гвозди — мудборд v2.jpg",
+  "Kitchen and living room sheets: Итоговые карты/03д — Кухня, общая карта.png, 04б — Гостиная, свет первого кадра.png",
+  "Music: The Fray, How to Save a Life, file Перенос в Cinema Studio/01 — Монтаж и сценарий/Музыка/Песня The Fray - How To Save A Life [ backingtrackx.com ].mp3"
+ ]
 }
