@@ -176,7 +176,7 @@ footer h2{font-size:clamp(64px,10vw,150px)}
    <p class="ex"><b>Words Like Nails:</b> the husband’s shout is timed from a real film performance, beat for beat. <b>Hamster Power</b> started from a university paper on how much power a hamster makes.</p></div></li>
   <li><span class="no">02</span><h3>Spend credits on the screen, not on retries</h3><div>
    <p>Paid generations are the expensive part, so the cheap decisions come first. Camera moves and rooms are blocked in Blender, prompts are tested on free image models, and every shot is generated one at a time and checked before the next one. Shots stay short and start from an approved frame: long takes in one generation fall apart. When a take has a flaw, I fix it in the edit with a cut, a mask or an upscale. A regeneration usually comes out worse.</p>
-   <p class="ex"><b>Game Night:</b> two regenerations were worse than the first take, so the first one stayed and a missing sleeve was painted back with a mask.</p></div></li>
+   <p class="ex"><b>Uninvited Guests:</b> two regenerations were worse than the first take, so the first one stayed and a missing sleeve was painted back with a mask.</p></div></li>
   <li><span class="no">03</span><h3>Assets first, then scenes</h3><div>
    <p>Every character gets a sheet before any scene is shot: face, outfit, proportions, built from real photos when it is a real person. Every location gets a map of its rooms and angles, attached to each generation so the room does not drift. Then I check continuity the way a script supervisor would: light direction and colour measured in numbers and matched shot to shot, clothes kept free of fine patterns that flicker, every still checked for the 8-pixel grid some image models leave behind.</p>
    <p class="ex"><b>Arrest for a Glitch:</b> my face comes from a sheet built on my real photos, and the voice is cloned from my own recording.</p></div></li>
@@ -296,7 +296,7 @@ document.getElementById('films').innerHTML=`<div class="film" style="margin-top:
  films.slice(1).map(x=>`<article class="film"><div class="wide${x.q?' q':''}">${frame(x)}</div>${story(x)}</article>`).join('');
 
 const vert=[
- ['gta-guests','Game Night','30 s · Reel · Nov 2026','I invited friends over to play a game. The game’s characters showed up instead. 2,439 views in two days, 95% of them not followers.'],
+ ['gta-guests','Uninvited Guests','30 s · Reel · Nov 2026','I invited friends over to play a game. The game’s characters showed up instead. 2,439 views in two days, 95% of them not followers.'],
  ['that-dream-again','That Dream Again','36 s · 4K · Nov 2026','A first-person dream in one take, down a ruined stairwell. A grey Blender blockout set the camera path, and Seedance followed it.','dream-blender-vs-seedance','The Blender blockout next to the film'],
  ['vika','Vika','10 s · character test','A painted 3D girl for a future cartoon: blue and red pencil strokes over the render, stepped animation under a smooth camera.']
 ];
