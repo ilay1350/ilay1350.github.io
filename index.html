@@ -33,7 +33,15 @@ video{display:block;width:100%;height:auto;background:#000;cursor:pointer}
 
 .wide{position:relative;width:min(92vw,1440px,calc(84vh*16/9));margin-inline:auto}
 .wide.q{width:min(92vw,1440px,calc(84vh*4/3))}
-.hero .wide{width:min(92vw,1440px,max(640px,calc((100vh - 380px)*16/9)))}
+.hero .wide{width:min(92vw,1440px,max(640px,calc((100vh - 400px)*16/9)))}
+.entries{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,36px);margin:0 0 clamp(24px,3vw,40px)}
+.entries>div{border-top:2px solid var(--ink);padding-top:12px}
+.entries h3{margin:0 0 6px;font-size:17px;font-weight:600}
+.entries p{margin:0;font-size:15px;line-height:1.45;color:#c9c6bf}
+.entries .go{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px}
+.entries .go a{color:var(--acc);font-weight:500}
+.start{margin:12px 0 0;max-width:34em}
+@media(max-width:800px){.entries{grid-template-columns:minmax(0,1fr)}}
 .wide video{border-radius:2px}
 .hint{position:absolute;right:14px;bottom:12px;font-size:13px;color:#fff;background:rgba(0,0,0,.55);padding:4px 10px;border-radius:2px;pointer-events:none;transition:opacity .2s}
 .wide.on .hint{opacity:0}
@@ -162,12 +170,17 @@ footer h2{font-size:clamp(64px,10vw,150px)}
  <div class="pad w">
   <div class="heroinfo">
    <img class="ava" src="media/ilia.jpg" alt="Ilia Shiriaev" width="132" height="132">
-   <div><h1 class="big">Ilia Shiriaev</h1><p class="lede">AI filmmaker. I write and direct short films, generate every shot, and cut, score and grade them myself.</p></div>
+   <div><h1 class="big">Ilia Shiriaev</h1><p class="lede">Director of AI video and animation. I make pilots and short films, edit them, and automate work with video archives.</p></div>
    <div class="side">
-    <p class="meta" style="margin:0">Moscow · UX/UI designer by trade</p>
-    <div class="cta"><a class="btn solid" href="https://t.me/ilay1350">Discuss a project on Telegram</a><a href="mailto:ilay1350@gmail.com">ilay1350@gmail.com</a></div>
+    <div class="cta" style="margin-top:0"><a class="btn solid" href="https://t.me/ilay1350">Send a brief or a reference</a><a href="mailto:ilay1350@gmail.com">ilay1350@gmail.com</a></div>
+    <p class="meta start">You can start small: one paid scene, or a couple of Reels cut from one source.</p>
     <div class="links"><a href="https://x.com/Ilaycut">X @Ilaycut</a><a href="https://www.youtube.com/@ilay-exe">YouTube @ilay-exe</a><a href="https://www.instagram.com/ilay.exe/">Instagram @ilay.exe</a></div>
    </div>
+  </div>
+  <div class="entries">
+   <div><h3>Make a film</h3><p>A short film from an idea or a brief. I write it, generate every shot, then cut, score and grade it. Both films were made for one hackathon.</p><p class="go"><a href="#top">Almost Time</a><a href="#film-stay">Stay</a></p></div>
+   <div><h3>Make a series</h3><p>Characters that stay on model from episode to episode, with a fixed look and a running gag. Two episodes so far, 18 s each.</p><p class="go"><a href="#animation">Pik, episodes 1 and 2</a></p></div>
+   <div><h3>Sort out a video archive and the editing</h3><p>4,699 raw videos turned into a library searchable by what was said; rough cuts now assemble in DaVinci Resolve in hours, not weeks.</p><p class="go"><a href="#editing">A surgeon’s blog</a></p></div>
   </div>
  </div>
  <div class="wide" data-film="almost-time"></div>
@@ -261,7 +274,8 @@ footer h2{font-size:clamp(64px,10vw,150px)}
 <footer class="pad" id="contact">
  <div class="w">
   <h2 class="big">Have a project?</h2>
-  <div class="cta" style="margin-top:28px"><a class="btn solid" href="https://t.me/ilay1350">Telegram @ilay1350</a><a href="mailto:ilay1350@gmail.com">ilay1350@gmail.com</a></div>
+  <div class="cta" style="margin-top:28px"><a class="btn solid" href="https://t.me/ilay1350">Send a brief or a reference</a><a href="https://t.me/ilay1350">Telegram @ilay1350</a><a href="mailto:ilay1350@gmail.com">ilay1350@gmail.com</a></div>
+  <p class="meta start">You can start small: one paid scene, or a couple of Reels cut from one source.</p>
   <div class="links" style="margin-top:48px"><span>Ilia Shiriaev · AI filmmaker · Moscow</span><a href="https://x.com/Ilaycut">X</a><a href="https://www.youtube.com/@ilay-exe">YouTube</a><a href="https://www.instagram.com/ilay.exe/">Instagram</a></div>
  </div>
 </footer>
@@ -320,7 +334,7 @@ const frame=x=>`${vid(x.f,x.pos,x.t)}<span class="hint">Click for sound</span>`;
 
 document.querySelector('[data-film="almost-time"]').innerHTML=frame(films[0]);
 document.getElementById('films').innerHTML=`<div class="film" style="margin-top:clamp(56px,6vw,90px)">${story(films[0])}</div>`+
- films.slice(1).map(x=>`<article class="film"><div class="wide${x.q?' q':''}">${frame(x)}</div>${story(x)}</article>`).join('');
+ films.slice(1).map(x=>`<article class="film" id="film-${x.f}"><div class="wide${x.q?' q':''}">${frame(x)}</div>${story(x)}</article>`).join('');
 
 const vert=[
  ['that-dream-again','That Dream Again','36 s · 4K · Nov 2026','A first-person dream in one take, down a ruined stairwell. A grey Blender blockout set the camera path, and Seedance followed it.','dream-blender-vs-seedance','The Blender blockout next to the film'],
